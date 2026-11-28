@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T12:48:36+00:00",
+ "built": "2026-11-28T20:48:53+00:00",
  "scores": {
   "ok": true,
   "games": 3196,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 550,
-  "not_active": 126,
+  "not_active": 123,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
@@ -424,18 +424,6 @@
    {
     "team": "CIN",
     "player": "Andrei Iosivas",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CLE",
-    "player": "Raheim Sanders",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "player": "Cam Taylor-Britt",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
@@ -482,25 +470,19 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "NYJ",
-    "player": "T'Vondre Sweat",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
     "team": "SF",
     "player": "Austen Pleasants",
     "espn": "IR",
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 14,
+  "n_status_disagree": 11,
   "qb_flags": [],
-  "checked": "2026-11-28T12:48:49+00:00"
+  "checked": "2026-11-28T20:49:03+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261128T124830Z.json",
+  "snapshot": "odds_20261128T204846Z.json",
   "games": 22,
   "books_seen": {
    "draftkings": 22,
