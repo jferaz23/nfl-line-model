@@ -194,7 +194,7 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,8,Jaxon Smith-Njigba,SEA,rec_yds,under,100.5,88.6,-0.48,,green,118.0,L,,-1.0,
 2026,9,Derrick Henry,BAL,rush_yds,under,70.5,59.7,-0.46,,top,57.0,W,,0.8695652173913043,
 2026,9,Parker Washington,JAX,receptions,under,4.5,3.7,-0.43,,top,2.0,W,,0.8695652173913043,
-2026,9,Chase Brown,CIN,receptions,over,3.5,4.9,0.8,receptions,green,3.0,L,,-1.0,
+2026,9,Shedeur Sanders,CLE,pass_tds,under,1.5,0.5,-1.12,pass_tds,top,2.0,L,,-1.0,
 2026,9,Chuba Hubbard,CAR,rush_yds,under,67.5,59.6,-0.34,,top,79.0,L,,-1.0,
 2026,9,KC Concepcion,CLE,receptions,under,4.5,3.5,-0.54,receptions,top,4.0,W,,0.8695652173913043,
 2026,9,Malik Willis,MIA,rush_yds,under,30.5,24.4,-0.26,,green,7.0,W,,0.8695652173913043,
@@ -210,6 +210,7 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,9,Keenan Allen,IND,rec_yds,over,40.5,53.5,0.53,over,,26.0,L,,-1.0,
 2026,9,Josh Downs,IND,receptions,under,4.5,3.7,-0.48,,top,3.0,W,,0.8695652173913043,
 2026,9,Dak Prescott,DAL,pass_tds,under,2.5,1.7,-0.87,pass_tds,,2.0,W,,0.8695652173913043,
+2026,9,Chase Brown,CIN,receptions,over,3.5,4.9,0.8,receptions,green,3.0,L,,-1.0,
 2026,9,Bijan Robinson,ATL,rush_yds,under,98.5,75.1,-1.0,under,top,100.0,L,,-1.0,
 2026,9,Kyle Pitts,ATL,receptions,under,4.5,3.6,-0.51,receptions,top,3.0,W,,0.8695652173913043,
 2026,9,Chase Brown,CIN,rush_yds,over,49.5,64.4,0.64,over,,57.0,W,,0.8695652173913043,
@@ -217,7 +218,6 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,9,Chase Brown,CIN,rec_yds,over,23.5,37.1,0.55,over,,18.0,L,,-1.0,
 2026,9,Bijan Robinson,ATL,receptions,under,3.5,2.9,-0.33,,top,6.0,L,,-1.0,
 2026,9,Drake London,ATL,receptions,under,5.5,4.7,-0.47,,top,5.0,W,,0.8695652173913043,
-2026,9,Shedeur Sanders,CLE,pass_tds,under,1.5,0.5,-1.12,pass_tds,top,2.0,L,,-1.0,
 2026,9,Juwan Johnson,NO,receptions,under,3.5,2.9,-0.33,,top,2.0,W,,0.8695652173913043,
 2026,9,Breece Hall,NYJ,rush_yds,over,37.5,51.9,0.62,over,,61.0,W,,0.8695652173913043,
 2026,9,Shedeur Sanders,CLE,pass_yds,under,191.5,90.0,-1.5,under,,297.0,L,,-1.0,
@@ -374,7 +374,7 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,10,Tee Higgins,CIN,rec_yds,under,76.5,65.8,-0.43,,green,66.0,W,-111.0,0.8695652173913043,0.9009009009009009
 2026,10,Javonte Williams,DAL,receptions,under,2.5,2.0,-0.28,,top,1.0,W,116.0,0.8695652173913043,1.16
 2026,10,Javonte Williams,DAL,rush_yds,under,59.5,55.4,-0.18,,green,63.0,L,-110.0,-1.0,-1.0
-2026,10,Dak Prescott,DAL,pass_tds,over,1.5,2.0,0.58,pass_tds,,5.0,W,-204.0,0.8695652173913043,0.49019607843137253
+2026,10,Tyler Higbee,LA,rec_yds,under,34.5,27.8,-0.27,,green,17.0,W,-109.0,0.8695652173913043,0.9174311926605505
 2026,10,Brevyn Spann-Ford,DAL,receptions,under,2.5,1.9,-0.34,,top,1.0,W,120.0,0.8695652173913043,1.2
 2026,10,Jalen Nailor,LV,receptions,over,1.5,2.3,0.45,,green,1.0,L,103.0,-1.0,-1.0
 2026,10,Jaxon Smith-Njigba,SEA,receptions,under,7.5,6.5,-0.56,receptions,,8.0,L,-139.0,-1.0,-1.0
@@ -389,7 +389,7 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,10,Colby Parkinson,LA,receptions,under,3.5,2.9,-0.34,,top,2.0,W,-110.0,0.8695652173913043,0.9090909090909091
 2026,10,Tyler Higbee,LA,receptions,under,3.5,2.6,-0.5,,top,3.0,W,-112.0,0.8695652173913043,0.8928571428571429
 2026,10,Deebo Samuel Sr.,SF,receptions,over,3.5,3.9,0.22,,top,3.0,L,113.0,-1.0,-1.0
-2026,10,Tyler Higbee,LA,rec_yds,under,34.5,27.8,-0.27,,green,17.0,W,-109.0,0.8695652173913043,0.9174311926605505
+2026,10,Dak Prescott,DAL,pass_tds,over,1.5,2.0,0.58,pass_tds,,5.0,W,-204.0,0.8695652173913043,0.49019607843137253
 2026,10,Matthew Stafford,LA,pass_yds,over,208.5,252.3,0.65,over,,249.0,W,,0.8695652173913043,
 2026,10,Christian McCaffrey,SF,receptions,over,4.5,4.9,0.22,,top,4.0,L,122.0,-1.0,-1.0
 2026,10,Colby Parkinson,LA,rec_yds,under,32.5,23.1,-0.38,,green,11.0,W,-114.0,0.8695652173913043,0.8771929824561403
@@ -398,13 +398,13 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,10,Trey McBride,ARI,receptions,under,6.5,5.8,-0.39,,green,5.0,W,-124.0,0.8695652173913043,0.8064516129032258
 2026,10,Kyren Williams,LA,rush_yds,under,65.5,61.5,-0.17,,green,23.0,W,-109.0,0.8695652173913043,0.9174311926605505
 2026,10,Oronde Gadsden II,LAC,rec_yds,over,10.5,23.7,0.53,over,,7.0,L,,-1.0,
-2026,10,Derrick Henry,BAL,rush_yds,under,82.5,73.2,-0.4,,top,10.0,W,,0.8695652173913043,
 2026,10,Tre Harris,LAC,rec_yds,under,43.5,33.4,-0.41,,green,86.0,L,,-1.0,
+2026,10,Derrick Henry,BAL,rush_yds,under,82.5,73.2,-0.4,,top,10.0,W,,0.8695652173913043,
 2026,10,Justin Herbert,LAC,pass_tds,over,0.5,1.0,0.58,pass_tds,,0.0,L,,-1.0,
 2026,10,Oronde Gadsden II,LAC,receptions,over,1.5,2.4,0.52,receptions,green,1.0,L,,-1.0,
 2026,10,Rashod Bateman,BAL,receptions,under,2.5,1.9,-0.32,,top,3.0,L,,-1.0,
-2026,10,Ja'Kobi Lane,BAL,receptions,under,2.5,1.5,-0.56,receptions,top,3.0,L,,-1.0,
 2026,10,Zay Flowers,BAL,receptions,under,5.5,4.3,-0.66,receptions,top,6.0,L,,-1.0,
+2026,10,Ja'Kobi Lane,BAL,receptions,under,2.5,1.5,-0.56,receptions,top,3.0,L,,-1.0,
 2026,11,David Montgomery,HOU,rush_yds,under,56.5,39.3,-0.74,under,top,107.0,L,,-1.0,
 2026,11,Anthony Gould,IND,rec_yds,under,20.5,10.3,-0.41,,green,48.0,L,,-1.0,
 2026,11,Anthony Gould,IND,receptions,under,2.5,1.0,-0.85,receptions,top,2.0,W,,0.8695652173913043,
@@ -514,12 +514,12 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,12,Jaydn Ott,KC,rush_yds,over,5.5,26.3,0.9,over,,0.0,L,,-1.0,
 2026,12,Travis Kelce,KC,receptions,under,4.5,3.5,-0.54,receptions,top,4.0,W,,0.8695652173913043,
 2026,12,Khalil Shakir,BUF,rec_yds,over,36.5,51.6,0.61,over,,33.0,L,,-1.0,
-2026,12,Jonah Coleman,DEN,receptions,under,3.5,2.8,-0.4,,top,8.0,L,,-1.0,
 2026,12,Jonah Coleman,DEN,rush_yds,under,75.5,58.6,-0.73,under,top,26.0,W,,0.8695652173913043,
-2026,12,Bo Nix,DEN,pass_yds,under,203.5,158.9,-0.66,under,,169.0,W,,0.8695652173913043,
+2026,12,Mason Rudolph,PIT,pass_yds,under,173.5,113.5,-0.89,under,,142.0,W,,0.8695652173913043,
 2026,12,Jaylen Warren,PIT,rush_yds,under,64.5,55.1,-0.41,,top,46.0,W,,0.8695652173913043,
 2026,12,Jaylen Waddle,DEN,rec_yds,under,44.5,36.8,-0.31,,green,53.0,L,,-1.0,
+2026,12,Roman Wilson,PIT,rec_yds,over,12.5,26.5,0.57,over,,37.0,W,,0.8695652173913043,
 2026,12,Troy Franklin,DEN,receptions,over,0.5,1.5,0.53,receptions,green,1.0,W,,0.8695652173913043,
 2026,12,Bo Nix,DEN,pass_tds,under,1.5,0.8,-0.78,pass_tds,,0.0,W,,0.8695652173913043,
-2026,12,Mason Rudolph,PIT,pass_yds,under,173.5,113.5,-0.89,under,,142.0,W,,0.8695652173913043,
-2026,12,Roman Wilson,PIT,rec_yds,over,12.5,26.5,0.57,over,,37.0,W,,0.8695652173913043,
+2026,12,Bo Nix,DEN,pass_yds,under,203.5,158.9,-0.66,under,,169.0,W,,0.8695652173913043,
+2026,12,Jonah Coleman,DEN,receptions,under,3.5,2.8,-0.4,,top,8.0,L,,-1.0,
