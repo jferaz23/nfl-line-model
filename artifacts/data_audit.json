@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29T01:55:50+00:00",
+ "built": "2026-11-29T09:59:50+00:00",
  "scores": {
   "ok": true,
   "games": 3196,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 550,
-  "not_active": 122,
+  "not_active": 123,
   "matched_share": 0.998,
   "unmatched": [
    {
@@ -421,6 +421,18 @@
     "player": "Zachary Carter",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "CAR",
+    "player": "Jonathon Brooks",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CAR",
+    "player": "Thomas Incoom",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
    },
    {
     "team": "CIN",
@@ -442,6 +454,12 @@
    },
    {
     "team": "LV",
+    "player": "Darrell Luter Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LV",
     "player": "Jackson Powers-Johnson",
     "espn": "IR",
     "league": "OUT"
@@ -451,12 +469,6 @@
     "player": "Tim Keenan III",
     "espn": "IR",
     "league": "OUT"
-   },
-   {
-    "team": "LV",
-    "player": "Darrell Luter Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
    },
    {
     "team": "NE",
@@ -474,16 +486,46 @@
     "team": "NYJ",
     "player": "David Onyemata",
     "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "TB",
+    "player": "Josh Hayes",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "TB",
+    "player": "Benjamin Morrison",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "TB",
+    "player": "Jalen McMillan",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TB",
+    "player": "Christian Rozeboom",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TEN",
+    "player": "Fernando Carmona",
+    "espn": "IR",
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 10,
+  "n_status_disagree": 17,
   "qb_flags": [],
-  "checked": "2026-11-29T01:56:02+00:00"
+  "checked": "2026-11-29T10:00:04+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261129T015544Z.json",
+  "snapshot": "odds_20261129T095944Z.json",
   "games": 22,
   "books_seen": {
    "draftkings": 22,
@@ -495,7 +537,7 @@
    "prophetx": 12,
    "betmgm": 11,
    "hardrockbet": 12,
-   "pinnacle": 11
+   "pinnacle": 12
   },
   "configured_missing": []
  }
