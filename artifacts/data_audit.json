@@ -1,5 +1,5 @@
 {
- "built": "2026-11-28T20:48:53+00:00",
+ "built": "2026-11-29T01:55:50+00:00",
  "scores": {
   "ok": true,
   "games": 3196,
@@ -404,10 +404,17 @@
  "injuries": {
   "ok": true,
   "listings": 550,
-  "not_active": 123,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
+  "not_active": 122,
+  "matched_share": 0.998,
+  "unmatched": [
+   {
+    "team": "TEN",
+    "full_name": "Matthew Wright",
+    "position": "PK",
+    "report_status": "ACTIVE"
+   }
+  ],
+  "n_unmatched": 1,
   "status_disagreements": [
    {
     "team": "ARI",
@@ -420,12 +427,6 @@
     "player": "Jalen Davis",
     "espn": "IR",
     "league": "DOUBTFUL"
-   },
-   {
-    "team": "CIN",
-    "player": "Andrei Iosivas",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
    },
    {
     "team": "JAX",
@@ -441,15 +442,27 @@
    },
    {
     "team": "LV",
-    "player": "Patrick Johnson",
+    "player": "Jackson Powers-Johnson",
     "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "LV",
+    "player": "Tim Keenan III",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "LV",
+    "player": "Darrell Luter Jr.",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
-    "team": "MIA",
-    "player": "Ronnie Harrison Jr.",
+    "team": "NE",
+    "player": "A.J. Brown",
     "espn": "IR",
-    "league": "QUESTIONABLE"
+    "league": "OUT"
    },
    {
     "team": "NE",
@@ -458,31 +471,19 @@
     "league": "OUT"
    },
    {
-    "team": "NE",
-    "player": "Alijah Vera-Tucker",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
     "team": "NYJ",
     "player": "David Onyemata",
     "espn": "IR",
     "league": "QUESTIONABLE"
-   },
-   {
-    "team": "SF",
-    "player": "Austen Pleasants",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 11,
+  "n_status_disagree": 10,
   "qb_flags": [],
-  "checked": "2026-11-28T20:49:03+00:00"
+  "checked": "2026-11-29T01:56:02+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261128T204846Z.json",
+  "snapshot": "odds_20261129T015544Z.json",
   "games": 22,
   "books_seen": {
    "draftkings": 22,
