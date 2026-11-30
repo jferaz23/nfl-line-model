@@ -1,9 +1,9 @@
 {
- "built": "2026-11-29T18:39:59+00:00",
+ "built": "2026-11-30T00:00:58+00:00",
  "scores": {
   "ok": true,
-  "games": 3196,
-  "matched": 3196,
+  "games": 3202,
+  "matched": 3202,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3196,
+  "games": 3202,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,24 +403,11 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 550,
-  "not_active": 159,
-  "matched_share": 0.996,
-  "unmatched": [
-   {
-    "team": "NO",
-    "full_name": "Mike Reid",
-    "position": "CB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "TEN",
-    "full_name": "Matthew Wright",
-    "position": "PK",
-    "report_status": "OUT"
-   }
-  ],
-  "n_unmatched": 2,
+  "listings": 250,
+  "not_active": 86,
+  "matched_share": 1.0,
+  "unmatched": [],
+  "n_unmatched": 0,
   "status_disagreements": [
    {
     "team": "ARI",
@@ -441,32 +428,26 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "CIN",
-    "player": "Tee Higgins",
+    "team": "CLE",
+    "player": "Denzel Boston",
     "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
-    "team": "CIN",
-    "player": "Jalen Davis",
-    "espn": "IR",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "JAX",
-    "player": "Patrick Mekari",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "JAX",
-    "player": "BJ Green II",
-    "espn": "IR",
-    "league": "OUT"
+    "team": "LV",
+    "player": "Darrell Luter Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
    },
    {
     "team": "LV",
-    "player": "Darrell Luter Jr.",
+    "player": "JJ Pegues",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LV",
+    "player": "Brock Bowers",
     "espn": "OUT",
     "league": "QUESTIONABLE"
    },
@@ -483,6 +464,30 @@
     "league": "OUT"
    },
    {
+    "team": "LAC",
+    "player": "Akheem Mesidor",
+    "espn": "OUT",
+    "league": "DOUBTFUL"
+   },
+   {
+    "team": "LAC",
+    "player": "Tarheeb Still",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LAC",
+    "player": "Brenen Thompson",
+    "espn": "OUT",
+    "league": "DOUBTFUL"
+   },
+   {
+    "team": "NE",
+    "player": "Walter Rouse",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "NE",
     "player": "A.J. Brown",
     "espn": "IR",
@@ -491,30 +496,6 @@
    {
     "team": "NE",
     "player": "Romeo Doubs",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "NO",
-    "player": "Asim Richards",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NO",
-    "player": "Taliese Fuaga",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYG",
-    "player": "Andru Phillips",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYJ",
-    "player": "David Onyemata",
     "espn": "IR",
     "league": "OUT"
    },
@@ -541,33 +522,27 @@
     "player": "Christian Rozeboom",
     "espn": "IR",
     "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "Fernando Carmona",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 21,
+  "n_status_disagree": 19,
   "qb_flags": [],
-  "checked": "2026-11-29T18:40:10+00:00"
+  "checked": "2026-11-30T00:01:10+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261129T183950Z.json",
-  "games": 12,
+  "snapshot": "odds_20261130T000054Z.json",
+  "games": 19,
   "books_seen": {
-   "draftkings": 12,
-   "fanduel": 11,
-   "betrivers": 12,
-   "novig": 12,
-   "prophetx": 12,
-   "betmgm": 11,
-   "hardrockbet": 12,
-   "pinnacle": 11,
-   "lowvig": 5,
-   "betonlineag": 5
+   "draftkings": 19,
+   "fanduel": 19,
+   "betrivers": 19,
+   "novig": 19,
+   "prophetx": 17,
+   "betmgm": 19,
+   "hardrockbet": 6,
+   "pinnacle": 5,
+   "betonlineag": 9,
+   "lowvig": 9
   },
   "configured_missing": []
  }
