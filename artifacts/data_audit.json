@@ -1,9 +1,9 @@
 {
- "built": "2026-11-30T00:50:58+00:00",
+ "built": "2026-11-30T09:35:09+00:00",
  "scores": {
   "ok": true,
-  "games": 3202,
-  "matched": 3202,
+  "games": 3206,
+  "matched": 3206,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,13 +12,13 @@
  },
  "lines": {
   "ok": true,
-  "games": 3202,
+  "games": 3206,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
   "favorite_disagree": [],
   "n_favorite_disagree": 0,
-  "spread_result_corr": 0.442,
+  "spread_result_corr": 0.443,
   "moneyline_entry_errors": [
    "2015_01_KC_HOU",
    "2015_15_TB_STL",
@@ -403,18 +403,12 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 250,
-  "not_active": 89,
+  "listings": 50,
+  "not_active": 16,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
-   {
-    "team": "ARI",
-    "player": "Zachary Carter",
-    "espn": "IR",
-    "league": "OUT"
-   },
    {
     "team": "CAR",
     "player": "Jonathon Brooks",
@@ -426,78 +420,6 @@
     "player": "Thomas Incoom",
     "espn": "IR",
     "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CLE",
-    "player": "Denzel Boston",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
-    "player": "JJ Pegues",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
-    "player": "Brock Bowers",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
-    "player": "Darrell Luter Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
-    "player": "Jackson Powers-Johnson",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "LV",
-    "player": "Tim Keenan III",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "LAC",
-    "player": "Akheem Mesidor",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "LAC",
-    "player": "Tarheeb Still",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LAC",
-    "player": "Brenen Thompson",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "NE",
-    "player": "Walter Rouse",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NE",
-    "player": "A.J. Brown",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "NE",
-    "player": "Romeo Doubs",
-    "espn": "IR",
-    "league": "OUT"
    },
    {
     "team": "TB",
@@ -524,26 +446,27 @@
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 19,
+  "n_status_disagree": 6,
   "qb_flags": [],
-  "checked": "2026-11-30T00:51:12+00:00"
+  "checked": "2026-11-30T09:35:21+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261130T005055Z.json",
-  "games": 16,
+  "snapshot": "odds_20261130T093505Z.json",
+  "games": 15,
   "books_seen": {
-   "draftkings": 16,
-   "fanduel": 16,
-   "betrivers": 16,
-   "betonlineag": 10,
-   "lowvig": 10,
-   "novig": 16,
-   "betmgm": 16,
-   "pinnacle": 3,
-   "prophetx": 14,
-   "hardrockbet": 3
+   "draftkings": 15,
+   "fanduel": 15,
+   "lowvig": 11,
+   "betonlineag": 11,
+   "novig": 15,
+   "betmgm": 15,
+   "pinnacle": 12,
+   "hardrockbet": 15,
+   "prophetx": 15
   },
-  "configured_missing": []
+  "configured_missing": [
+   "betrivers"
+  ]
  }
 }
