@@ -1,5 +1,5 @@
 {
- "built": "2026-11-30T00:02:46+00:00",
+ "built": "2026-11-30T00:50:58+00:00",
  "scores": {
   "ok": true,
   "games": 3202,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 250,
-  "not_active": 87,
+  "not_active": 89,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
@@ -435,12 +435,6 @@
    },
    {
     "team": "LV",
-    "player": "Darrell Luter Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
     "player": "JJ Pegues",
     "espn": "OUT",
     "league": "QUESTIONABLE"
@@ -448,6 +442,12 @@
    {
     "team": "LV",
     "player": "Brock Bowers",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LV",
+    "player": "Darrell Luter Jr.",
     "espn": "OUT",
     "league": "QUESTIONABLE"
    },
@@ -526,23 +526,23 @@
   ],
   "n_status_disagree": 19,
   "qb_flags": [],
-  "checked": "2026-11-30T00:02:58+00:00"
+  "checked": "2026-11-30T00:51:12+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261130T000241Z.json",
-  "games": 19,
+  "snapshot": "odds_20261130T005055Z.json",
+  "games": 16,
   "books_seen": {
-   "draftkings": 19,
-   "fanduel": 19,
-   "novig": 19,
-   "prophetx": 17,
-   "betmgm": 19,
-   "hardrockbet": 6,
-   "betrivers": 18,
-   "pinnacle": 5,
-   "betonlineag": 9,
-   "lowvig": 9
+   "draftkings": 16,
+   "fanduel": 16,
+   "betrivers": 16,
+   "betonlineag": 10,
+   "lowvig": 10,
+   "novig": 16,
+   "betmgm": 16,
+   "pinnacle": 3,
+   "prophetx": 14,
+   "hardrockbet": 3
   },
   "configured_missing": []
  }
