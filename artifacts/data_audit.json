@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T21:41:30+00:00",
+ "built": "2026-12-03T23:56:18+00:00",
  "scores": {
   "ok": true,
   "games": 3207,
@@ -404,17 +404,23 @@
  "injuries": {
   "ok": true,
   "listings": 700,
-  "not_active": 234,
-  "matched_share": 0.999,
+  "not_active": 246,
+  "matched_share": 0.997,
   "unmatched": [
    {
     "team": "BUF",
     "full_name": "Mike Danna",
     "position": "DE",
     "report_status": "ACTIVE"
+   },
+   {
+    "team": "SEA",
+    "full_name": "Nick Mullens",
+    "position": "QB",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 1,
+  "n_unmatched": 2,
   "status_disagreements": [
    {
     "team": "KC",
@@ -425,11 +431,11 @@
   ],
   "n_status_disagree": 1,
   "qb_flags": [],
-  "checked": "2026-12-03T21:41:40+00:00"
+  "checked": "2026-12-03T23:56:27+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261203T214121Z.json",
+  "snapshot": "odds_20261203T235611Z.json",
   "games": 29,
   "books_seen": {
    "draftkings": 29,
