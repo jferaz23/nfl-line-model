@@ -3,9 +3,9 @@
  "first_seen": "2026-09-29T17:24:00-04:00",
  "remaining_at": "2026-11-30T17:55:59-05:00",
  "last_api_run": "2026-11-30T22:54:49+00:00",
- "last_model_run": "2026-12-02T09:27:23+00:00",
+ "last_model_run": "2026-12-03T11:58:10+00:00",
  "last_decision": {
-  "at": "2026-12-02T09:27:23+00:00",
+  "at": "2026-12-03T11:58:10+00:00",
   "mode": "espn",
   "reason": "model refresh (every 3 h, free)"
  },
