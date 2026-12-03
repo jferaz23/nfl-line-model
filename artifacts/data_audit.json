@@ -1,9 +1,9 @@
 {
- "built": "2026-11-30T22:56:05+00:00",
+ "built": "2026-12-03T21:41:30+00:00",
  "scores": {
   "ok": true,
-  "games": 3206,
-  "matched": 3206,
+  "games": 3207,
+  "matched": 3207,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,13 +12,13 @@
  },
  "lines": {
   "ok": true,
-  "games": 3206,
+  "games": 3207,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
   "favorite_disagree": [],
   "n_favorite_disagree": 0,
-  "spread_result_corr": 0.443,
+  "spread_result_corr": 0.442,
   "moneyline_entry_errors": [
    "2015_01_KC_HOU",
    "2015_15_TB_STL",
@@ -403,56 +403,45 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 50,
-  "not_active": 14,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
+  "listings": 700,
+  "not_active": 234,
+  "matched_share": 0.999,
+  "unmatched": [
+   {
+    "team": "BUF",
+    "full_name": "Mike Danna",
+    "position": "DE",
+    "report_status": "ACTIVE"
+   }
+  ],
+  "n_unmatched": 1,
   "status_disagreements": [
    {
-    "team": "CAR",
-    "player": "Jonathon Brooks",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TB",
-    "player": "Jalen McMillan",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TB",
-    "player": "Josh Hayes",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "TB",
-    "player": "Benjamin Morrison",
+    "team": "KC",
+    "player": "Jalen Royals",
     "espn": "IR",
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 4,
+  "n_status_disagree": 1,
   "qb_flags": [],
-  "checked": "2026-11-30T22:56:15+00:00"
+  "checked": "2026-12-03T21:41:40+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261130T225559Z.json",
-  "games": 15,
+  "snapshot": "odds_20261203T214121Z.json",
+  "games": 29,
   "books_seen": {
-   "draftkings": 15,
-   "fanduel": 15,
-   "betrivers": 15,
-   "lowvig": 13,
-   "betonlineag": 13,
-   "novig": 15,
-   "betmgm": 15,
-   "pinnacle": 13,
-   "hardrockbet": 15,
-   "prophetx": 15
+   "draftkings": 29,
+   "fanduel": 29,
+   "betonlineag": 29,
+   "lowvig": 29,
+   "novig": 29,
+   "betrivers": 29,
+   "prophetx": 14,
+   "hardrockbet": 14,
+   "pinnacle": 14,
+   "betmgm": 14
   },
   "configured_missing": []
  }
