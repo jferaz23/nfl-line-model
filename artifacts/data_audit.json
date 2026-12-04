@@ -1,5 +1,5 @@
 {
- "built": "2026-12-03T23:56:18+00:00",
+ "built": "2026-12-04T00:00:36+00:00",
  "scores": {
   "ok": true,
   "games": 3207,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 700,
-  "not_active": 246,
+  "not_active": 252,
   "matched_share": 0.997,
   "unmatched": [
    {
@@ -424,18 +424,30 @@
   "status_disagreements": [
    {
     "team": "KC",
+    "player": "Peter Woods",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "KC",
+    "player": "Joshua Ezeudu",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "KC",
     "player": "Jalen Royals",
     "espn": "IR",
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 1,
+  "n_status_disagree": 3,
   "qb_flags": [],
-  "checked": "2026-12-03T23:56:27+00:00"
+  "checked": "2026-12-04T00:00:46+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261203T235611Z.json",
+  "snapshot": "odds_20261204T000029Z.json",
   "games": 29,
   "books_seen": {
    "draftkings": 29,
