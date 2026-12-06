@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06T11:58:17+00:00",
+ "built": "2026-12-06T20:20:57+00:00",
  "scores": {
   "ok": true,
   "games": 3208,
@@ -404,18 +404,36 @@
  "injuries": {
   "ok": true,
   "listings": 650,
-  "not_active": 179,
+  "not_active": 210,
   "matched_share": 0.998,
   "unmatched": [
    {
     "team": "BUF",
     "full_name": "Mike Danna",
     "position": "DE",
-    "report_status": "ACTIVE"
+    "report_status": "OUT"
    }
   ],
   "n_unmatched": 1,
   "status_disagreements": [
+   {
+    "team": "ARI",
+    "player": "Jon Gaines II",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "ARI",
+    "player": "Max Melton",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "ARI",
+    "player": "Eku Leota",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
    {
     "team": "ARI",
     "player": "Jeremiyah Love",
@@ -424,14 +442,38 @@
    },
    {
     "team": "ATL",
+    "player": "Michael Penix Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "ATL",
     "player": "Divine Deablo",
     "espn": "IR",
     "league": "DOUBTFUL"
    },
    {
+    "team": "BUF",
+    "player": "T.J. Sanders",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CHI",
+    "player": "Kyler Gordon",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "CHI",
     "player": "Hayden Large",
     "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CIN",
+    "player": "Tee Higgins",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
@@ -448,6 +490,12 @@
    },
    {
     "team": "DET",
+    "player": "Derrick Moore",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "DET",
     "player": "Malcolm Rodriguez",
     "espn": "IR",
     "league": "OUT"
@@ -457,6 +505,12 @@
     "player": "Isiah Pacheco",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "GB",
+    "player": "Kevin Zeitler",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
    },
    {
     "team": "GB",
@@ -472,6 +526,12 @@
    },
    {
     "team": "JAX",
+    "player": "Kaevon Merriweather",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "JAX",
     "player": "Walker Little",
     "espn": "IR",
     "league": "OUT"
@@ -484,9 +544,57 @@
    },
    {
     "team": "LAC",
+    "player": "Bud Dupree",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LAC",
     "player": "Brenen Thompson",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "MIA",
+    "player": "Willie Gay Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "MIA",
+    "player": "Julius Brents",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "MIN",
+    "player": "Myles Price",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NO",
+    "player": "Quincy Riley",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NO",
+    "player": "Martin Emerson Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NYG",
+    "player": "Francis Mauigoa",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NYG",
+    "player": "Abdul Carter",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
    },
    {
     "team": "NYG",
@@ -507,10 +615,34 @@
     "league": "DOUBTFUL"
    },
    {
+    "team": "SF",
+    "player": "Dominick Puni",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "TB",
     "player": "Josh Hayes",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "TEN",
+    "player": "John Franklin-Myers",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TEN",
+    "player": "Terrell Burgess",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TEN",
+    "player": "Alontae Taylor",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
    },
    {
     "team": "TEN",
@@ -523,33 +655,27 @@
     "player": "Jackson Slater",
     "espn": "IR",
     "league": "OUT"
-   },
-   {
-    "team": "WAS",
-    "player": "Ale Kaho",
-    "espn": "IR",
-    "league": "OUT"
    }
   ],
-  "n_status_disagree": 19,
+  "n_status_disagree": 41,
   "qb_flags": [],
-  "checked": "2026-12-06T11:58:26+00:00"
+  "checked": "2026-12-06T20:21:08+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261206T115807Z.json",
-  "games": 27,
+  "snapshot": "odds_20261206T202047Z.json",
+  "games": 13,
   "books_seen": {
-   "draftkings": 27,
-   "fanduel": 27,
-   "lowvig": 27,
-   "betonlineag": 27,
-   "novig": 27,
-   "betrivers": 27,
-   "prophetx": 14,
+   "draftkings": 13,
+   "fanduel": 13,
+   "novig": 13,
+   "betrivers": 13,
+   "prophetx": 13,
    "betmgm": 13,
    "pinnacle": 13,
-   "hardrockbet": 13
+   "hardrockbet": 13,
+   "betonlineag": 6,
+   "lowvig": 6
   },
   "configured_missing": []
  }
