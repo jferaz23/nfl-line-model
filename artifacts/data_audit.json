@@ -1,9 +1,9 @@
 {
- "built": "2026-12-06T20:20:57+00:00",
+ "built": "2026-12-07T00:01:23+00:00",
  "scores": {
   "ok": true,
-  "games": 3208,
-  "matched": 3208,
+  "games": 3215,
+  "matched": 3215,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3208,
+  "games": 3215,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,9 +403,9 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 650,
-  "not_active": 210,
-  "matched_share": 0.998,
+  "listings": 300,
+  "not_active": 91,
+  "matched_share": 0.997,
   "unmatched": [
    {
     "team": "BUF",
@@ -441,38 +441,8 @@
     "league": "OUT"
    },
    {
-    "team": "ATL",
-    "player": "Michael Penix Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "ATL",
-    "player": "Divine Deablo",
-    "espn": "IR",
-    "league": "DOUBTFUL"
-   },
-   {
     "team": "BUF",
     "player": "T.J. Sanders",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CHI",
-    "player": "Kyler Gordon",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CHI",
-    "player": "Hayden Large",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CIN",
-    "player": "Tee Higgins",
     "espn": "OUT",
     "league": "QUESTIONABLE"
    },
@@ -489,68 +459,8 @@
     "league": "OUT"
    },
    {
-    "team": "DET",
-    "player": "Derrick Moore",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "DET",
-    "player": "Malcolm Rodriguez",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "DET",
-    "player": "Isiah Pacheco",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "GB",
-    "player": "Kevin Zeitler",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "GB",
-    "player": "Jonathan Ford",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
     "team": "HOU",
     "player": "Jacob Hummel",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "JAX",
-    "player": "Kaevon Merriweather",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "JAX",
-    "player": "Walker Little",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "JAX",
-    "player": "Jarrian Jones",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "LAC",
-    "player": "Bud Dupree",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LAC",
-    "player": "Brenen Thompson",
     "espn": "IR",
     "league": "OUT"
    },
@@ -573,109 +483,31 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "NO",
-    "player": "Quincy Riley",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NO",
-    "player": "Martin Emerson Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYG",
-    "player": "Francis Mauigoa",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYG",
-    "player": "Abdul Carter",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYG",
-    "player": "Korie Black",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYG",
-    "player": "Tyrone Tracy Jr.",
-    "espn": "IR",
-    "league": "DOUBTFUL"
-   },
-   {
     "team": "PHI",
     "player": "Tank Bigsby",
     "espn": "IR",
     "league": "DOUBTFUL"
-   },
-   {
-    "team": "SF",
-    "player": "Dominick Puni",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TB",
-    "player": "Josh Hayes",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "TEN",
-    "player": "John Franklin-Myers",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "Terrell Burgess",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "Alontae Taylor",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "Chimere Dike",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "TEN",
-    "player": "Jackson Slater",
-    "espn": "IR",
-    "league": "OUT"
    }
   ],
-  "n_status_disagree": 41,
+  "n_status_disagree": 12,
   "qb_flags": [],
-  "checked": "2026-12-06T20:21:08+00:00"
+  "checked": "2026-12-07T00:01:37+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261206T202047Z.json",
-  "games": 13,
+  "snapshot": "odds_20261207T000117Z.json",
+  "games": 21,
   "books_seen": {
-   "draftkings": 13,
-   "fanduel": 13,
-   "novig": 13,
-   "betrivers": 13,
-   "prophetx": 13,
-   "betmgm": 13,
-   "pinnacle": 13,
+   "draftkings": 21,
+   "fanduel": 21,
+   "novig": 21,
+   "betrivers": 21,
+   "prophetx": 19,
+   "betmgm": 6,
    "hardrockbet": 13,
-   "betonlineag": 6,
-   "lowvig": 6
+   "pinnacle": 5,
+   "lowvig": 12,
+   "betonlineag": 12
   },
   "configured_missing": []
  }
