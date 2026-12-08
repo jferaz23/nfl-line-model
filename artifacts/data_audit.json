@@ -1,9 +1,9 @@
 {
- "built": "2026-12-08T00:42:19+00:00",
+ "built": "2026-12-08T11:20:02+00:00",
  "scores": {
   "ok": true,
-  "games": 3220,
-  "matched": 3220,
+  "games": 3221,
+  "matched": 3221,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3220,
+  "games": 3221,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -402,45 +402,273 @@
   ]
  },
  "injuries": {
-  "ok": true,
-  "listings": 50,
-  "not_active": 17,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
-  "status_disagreements": [
+  "ok": false,
+  "listings": 750,
+  "not_active": 182,
+  "matched_share": 0.863,
+  "unmatched": [
    {
-    "team": "DAL",
-    "player": "LT Overton",
-    "espn": "IR",
-    "league": "OUT"
+    "team": "BAL",
+    "full_name": "Roquan Smith",
+    "position": "LB",
+    "report_status": "ACTIVE"
    },
    {
-    "team": "DAL",
-    "player": "TJ Bass",
-    "espn": "IR",
-    "league": "OUT"
+    "team": "BAL",
+    "full_name": "T.J. Tampa",
+    "position": "CB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Ethan Burke",
+    "position": "LB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Mike Green",
+    "position": "LB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Nnamdi Madubuike",
+    "position": "DT",
+    "report_status": "OUT"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Olaivavega Ioane",
+    "position": "G",
+    "report_status": "OUT"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Jaylinn Hawkins",
+    "position": "S",
+    "report_status": "OUT"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Josh Cuevas",
+    "position": "TE",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Ja'Kobi Lane",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Devontez Walker",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Rashod Bateman",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Matt Hibner",
+    "position": "TE",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Riley Patterson",
+    "position": "PK",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Tyler Loop",
+    "position": "PK",
+    "report_status": "IR"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Lamar Jackson",
+    "position": "QB",
+    "report_status": "IR"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Aeneas Peebles",
+    "position": "DT",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Adam Randall",
+    "position": "RB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Chandler Rivers",
+    "position": "CB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Mark Andrews",
+    "position": "TE",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Justice Hill",
+    "position": "RB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Jacoby Brissett",
+    "position": "QB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Zay Flowers",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Derrick Henry",
+    "position": "RB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Marlon Humphrey",
+    "position": "CB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Elijah Sarratt",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "BUF",
+    "full_name": "Mike Danna",
+    "position": "DE",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Alec Pierce",
+    "position": "WR",
+    "report_status": "IR"
+   },
+   {
+    "team": "IND",
+    "full_name": "Anthony Richardson Sr.",
+    "position": "QB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Bryce Boettcher",
+    "position": "LB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Jerry Tillery",
+    "position": "DT",
+    "report_status": "OUT"
+   },
+   {
+    "team": "IND",
+    "full_name": "Jalen Travis",
+    "position": "OT",
+    "report_status": "OUT"
+   },
+   {
+    "team": "IND",
+    "full_name": "Charvarius Ward",
+    "position": "CB",
+    "report_status": "OUT"
+   },
+   {
+    "team": "IND",
+    "full_name": "Will Mallory",
+    "position": "TE",
+    "report_status": "OUT"
+   },
+   {
+    "team": "IND",
+    "full_name": "Seth McGowan",
+    "position": "RB",
+    "report_status": "OUT"
+   },
+   {
+    "team": "IND",
+    "full_name": "Ashton Dulin",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Deion Burks",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "DJ Giddens",
+    "position": "RB",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Anthony Gould",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Laquon Treadwell",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Spencer Shrader",
+    "position": "PK",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_status_disagree": 2,
+  "n_unmatched": 103,
+  "status_disagreements": [],
+  "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-08T00:42:30+00:00"
+  "checked": "2026-12-08T11:20:11+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261208T004215Z.json",
-  "games": 16,
+  "snapshot": "odds_20261208T111952Z.json",
+  "games": 15,
   "books_seen": {
-   "draftkings": 16,
-   "fanduel": 16,
-   "lowvig": 15,
-   "betonlineag": 15,
-   "novig": 16,
-   "betrivers": 16,
-   "betmgm": 16,
-   "pinnacle": 15,
-   "hardrockbet": 16,
-   "prophetx": 16
+   "draftkings": 15,
+   "fanduel": 15,
+   "betonlineag": 14,
+   "lowvig": 14,
+   "betrivers": 15,
+   "novig": 15,
+   "prophetx": 15,
+   "betmgm": 15,
+   "pinnacle": 14,
+   "hardrockbet": 15
   },
   "configured_missing": []
  }
