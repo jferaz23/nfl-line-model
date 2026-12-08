@@ -651,6 +651,13 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,13,Jordan Mason,MIN,rush_yds,under,58.5,42.6,-0.68,under,top,55.0,W,,0.8695652173913043,
 2026,13,Justin Jefferson,MIN,receptions,under,6.5,5.2,-0.75,receptions,top,13.0,L,,-1.0,
 2026,13,Dalton Kincaid,BUF,receptions,under,3.5,2.9,-0.33,,top,4.0,L,,-1.0,
+2026,13,CeeDee Lamb,DAL,receptions,under,7.5,6.4,-0.61,receptions,,5.0,W,-134.0,0.8695652173913043,0.746268656716418
+2026,13,CeeDee Lamb,DAL,rec_yds,under,84.5,74.8,-0.39,,green,99.0,L,-114.0,-1.0,-1.0
+2026,13,Zach Charbonnet,SEA,rush_yds,under,79.5,61.0,-0.8,under,top,111.0,L,-110.0,-1.0,-1.0
+2026,13,Dak Prescott,DAL,pass_yds,over,252.5,297.1,0.66,over,,193.0,L,,-1.0,
+2026,13,George Pickens,DAL,rec_yds,over,61.5,74.9,0.55,over,,23.0,L,-114.0,-1.0,-1.0
+2026,13,Emanuel Wilson,SEA,rush_yds,over,19.5,63.0,1.87,over,,87.0,W,-110.0,0.8695652173913043,0.9090909090909091
+2026,13,Ryan Flournoy,DAL,receptions,over,2.5,3.1,0.34,,green,4.0,W,-102.0,0.8695652173913043,0.9803921568627451
 2026,13,Roman Wilson,PIT,receptions,over,0.5,1.9,0.78,receptions,,1.0,W,-143.0,0.8695652173913043,0.6993006993006993
 2026,13,Roman Wilson,PIT,rec_yds,over,1.5,25.9,0.99,over,,31.0,W,-113.0,0.8695652173913043,0.8849557522123894
 2026,13,DK Metcalf,PIT,rec_yds,over,31.5,46.0,0.59,over,,59.0,W,-110.0,0.8695652173913043,0.9090909090909091
@@ -660,3 +667,4 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,13,David Montgomery,HOU,receptions,under,1.5,1.5,0.0,,green,4.0,L,101.0,-1.0,-1.0
 2026,13,Mason Rudolph,PIT,rush_yds,under,5.5,4.6,-0.04,,green,2.0,W,-105.0,0.8695652173913043,0.9523809523809523
 2026,13,Darnell Washington,PIT,receptions,over,1.5,1.9,0.22,,top,1.0,L,115.0,-1.0,-1.0
+2026,13,Jaxon Smith-Njigba,SEA,rec_yds,under,112.5,103.5,-0.37,,green,32.0,W,-111.0,0.8695652173913043,0.9009009009009009
