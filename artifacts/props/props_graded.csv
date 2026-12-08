@@ -580,6 +580,7 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,12,Jack Bech,LV,receptions,under,3.5,2.8,-0.38,,top,1.0,W,,0.8695652173913043,
 2026,12,Harold Fannin Jr.,CLE,receptions,under,4.5,3.7,-0.43,,top,6.0,L,,-1.0,
 2026,12,Quinshon Judkins,CLE,rush_yds,under,61.5,52.8,-0.37,,top,42.0,W,,0.8695652173913043,
+2026,13,Tai Felton,MIN,receptions,under,2.5,1.9,-0.36,,top,3.0,L,,-1.0,
 2026,13,Emmett Johnson,KC,rush_yds,over,22.5,50.0,1.19,over,,-2.0,L,,-1.0,
 2026,13,Konata Mumpfield,LA,rec_yds,under,44.5,29.8,-0.6,under,top,33.0,W,,0.8695652173913043,
 2026,13,Tyler Higbee,LA,receptions,under,3.5,2.3,-0.66,receptions,top,2.0,W,,0.8695652173913043,
@@ -625,3 +626,37 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,13,Spencer Rattler,NO,pass_yds,under,201.5,133.4,-1.01,under,,114.0,W,,0.8695652173913043,
 2026,13,Ted Hurst III,TB,receptions,over,1.5,2.5,0.58,receptions,green,2.0,W,,0.8695652173913043,
 2026,13,Savion Williams,GB,receptions,under,2.5,1.8,-0.41,,top,1.0,W,,0.8695652173913043,
+2026,13,Saquon Barkley,PHI,rush_yds,under,53.5,40.2,-0.57,under,top,100.0,L,,-1.0,
+2026,13,Khalil Shakir,BUF,rec_yds,over,36.5,60.5,0.97,over,,90.0,W,,0.8695652173913043,
+2026,13,Tommy DeVito,NE,rush_yds,under,17.5,11.1,-0.27,,green,31.0,L,,-1.0,
+2026,13,Jonah Coleman,DEN,rec_yds,over,16.5,29.2,0.51,over,,3.0,L,,-1.0,
+2026,13,Bo Nix,DEN,pass_yds,under,203.5,162.7,-0.6,under,,258.0,L,,-1.0,
+2026,13,Jonah Coleman,DEN,rush_yds,under,78.5,59.0,-0.83,under,top,90.0,L,,-1.0,
+2026,13,Greg Dulcich,MIA,receptions,under,3.5,2.9,-0.32,,top,2.0,W,,0.8695652173913043,
+2026,13,Joe Milton III,PHI,pass_tds,under,1.5,1.0,-0.56,pass_tds,,2.0,L,,-1.0,
+2026,13,Simi Fehoko,ARI,receptions,under,2.5,1.7,-0.47,,top,1.0,W,,0.8695652173913043,
+2026,13,Will Shipley,PHI,receptions,under,1.5,0.9,-0.35,,top,0.0,W,,0.8695652173913043,
+2026,13,Saquon Barkley,PHI,receptions,under,1.5,0.8,-0.39,,top,1.0,W,,0.8695652173913043,
+2026,13,Tyler Allgeier,ARI,rush_yds,under,62.5,53.8,-0.37,,top,141.0,L,,-1.0,
+2026,13,RJ Harvey,DEN,rec_yds,over,18.5,30.9,0.5,over,,49.0,W,,0.8695652173913043,
+2026,13,Joe Milton III,PHI,rush_yds,under,27.5,21.5,-0.26,,green,-4.0,W,,0.8695652173913043,
+2026,13,Simi Fehoko,ARI,rec_yds,under,30.5,17.6,-0.52,under,top,6.0,W,,0.8695652173913043,
+2026,13,Tommy DeVito,NE,pass_yds,under,173.5,113.8,-0.88,under,,265.0,L,,-1.0,
+2026,13,Romeo Doubs,NE,receptions,over,1.5,2.8,0.7,receptions,green,1.0,L,,-1.0,
+2026,13,Mack Hollins,NE,rec_yds,over,27.5,42.5,0.61,over,,42.0,W,,0.8695652173913043,
+2026,13,Corey Kiner,NE,rush_yds,over,14.5,27.4,0.55,over,,16.0,W,,0.8695652173913043,
+2026,13,Romeo Doubs,NE,rec_yds,over,18.5,35.9,0.71,over,,29.0,W,,0.8695652173913043,
+2026,13,Rhamondre Stevenson,NE,receptions,under,3.5,2.8,-0.4,,top,4.0,L,,-1.0,
+2026,13,Justin Jefferson,MIN,rec_yds,under,86.5,66.2,-0.82,under,top,219.0,L,,-1.0,
+2026,13,Jordan Mason,MIN,rush_yds,under,58.5,42.6,-0.68,under,top,55.0,W,,0.8695652173913043,
+2026,13,Justin Jefferson,MIN,receptions,under,6.5,5.2,-0.75,receptions,top,13.0,L,,-1.0,
+2026,13,Dalton Kincaid,BUF,receptions,under,3.5,2.9,-0.33,,top,4.0,L,,-1.0,
+2026,13,Roman Wilson,PIT,receptions,over,0.5,1.9,0.78,receptions,,1.0,W,-143.0,0.8695652173913043,0.6993006993006993
+2026,13,Roman Wilson,PIT,rec_yds,over,1.5,25.9,0.99,over,,31.0,W,-113.0,0.8695652173913043,0.8849557522123894
+2026,13,DK Metcalf,PIT,rec_yds,over,31.5,46.0,0.59,over,,59.0,W,-110.0,0.8695652173913043,0.9090909090909091
+2026,13,Woody Marks,HOU,rush_yds,over,25.5,39.2,0.59,over,,45.0,W,-114.0,0.8695652173913043,0.8771929824561403
+2026,13,Nico Collins,HOU,rec_yds,under,57.5,48.7,-0.36,,top,15.0,W,-110.0,0.8695652173913043,0.9090909090909091
+2026,13,Germie Bernard,PIT,rec_yds,over,22.5,36.0,0.55,over,,7.0,L,-108.0,-1.0,-1.0
+2026,13,David Montgomery,HOU,receptions,under,1.5,1.5,0.0,,green,4.0,L,101.0,-1.0,-1.0
+2026,13,Mason Rudolph,PIT,rush_yds,under,5.5,4.6,-0.04,,green,2.0,W,-105.0,0.8695652173913043,0.9523809523809523
+2026,13,Darnell Washington,PIT,receptions,over,1.5,1.9,0.22,,top,1.0,L,115.0,-1.0,-1.0
