@@ -1,5 +1,5 @@
 {
- "built": "2026-12-07T11:22:17+00:00",
+ "built": "2026-12-08T00:42:19+00:00",
  "scores": {
   "ok": true,
   "games": 3220,
@@ -404,35 +404,41 @@
  "injuries": {
   "ok": true,
   "listings": 50,
-  "not_active": 14,
+  "not_active": 17,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
    {
     "team": "DAL",
-    "player": "Malachi Lawrence",
+    "player": "LT Overton",
     "espn": "IR",
-    "league": "QUESTIONABLE"
+    "league": "OUT"
+   },
+   {
+    "team": "DAL",
+    "player": "TJ Bass",
+    "espn": "IR",
+    "league": "OUT"
    }
   ],
-  "n_status_disagree": 1,
+  "n_status_disagree": 2,
   "qb_flags": [],
-  "checked": "2026-12-07T11:22:31+00:00"
+  "checked": "2026-12-08T00:42:30+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261207T112212Z.json",
+  "snapshot": "odds_20261208T004215Z.json",
   "games": 16,
   "books_seen": {
    "draftkings": 16,
    "fanduel": 16,
-   "lowvig": 14,
-   "betonlineag": 14,
+   "lowvig": 15,
+   "betonlineag": 15,
    "novig": 16,
    "betrivers": 16,
    "betmgm": 16,
-   "pinnacle": 11,
+   "pinnacle": 15,
    "hardrockbet": 16,
    "prophetx": 16
   },
