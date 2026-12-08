@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T11:20:02+00:00",
+ "built": "2026-12-08T22:34:36+00:00",
  "scores": {
   "ok": true,
   "games": 3221,
@@ -404,9 +404,27 @@
  "injuries": {
   "ok": false,
   "listings": 750,
-  "not_active": 182,
+  "not_active": 178,
   "matched_share": 0.863,
   "unmatched": [
+   {
+    "team": "BAL",
+    "full_name": "Nnamdi Madubuike",
+    "position": "DT",
+    "report_status": "QUESTIONABLE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Jaylinn Hawkins",
+    "position": "S",
+    "report_status": "QUESTIONABLE"
+   },
+   {
+    "team": "BAL",
+    "full_name": "Olaivavega Ioane",
+    "position": "G",
+    "report_status": "QUESTIONABLE"
+   },
    {
     "team": "BAL",
     "full_name": "Roquan Smith",
@@ -430,24 +448,6 @@
     "full_name": "Mike Green",
     "position": "LB",
     "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Nnamdi Madubuike",
-    "position": "DT",
-    "report_status": "OUT"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Olaivavega Ioane",
-    "position": "G",
-    "report_status": "OUT"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Jaylinn Hawkins",
-    "position": "S",
-    "report_status": "OUT"
    },
    {
     "team": "BAL",
@@ -565,6 +565,36 @@
    },
    {
     "team": "IND",
+    "full_name": "Jerry Tillery",
+    "position": "DT",
+    "report_status": "QUESTIONABLE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Jalen Travis",
+    "position": "OT",
+    "report_status": "QUESTIONABLE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Charvarius Ward",
+    "position": "CB",
+    "report_status": "QUESTIONABLE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Will Mallory",
+    "position": "TE",
+    "report_status": "QUESTIONABLE"
+   },
+   {
+    "team": "IND",
+    "full_name": "Seth McGowan",
+    "position": "RB",
+    "report_status": "QUESTIONABLE"
+   },
+   {
+    "team": "IND",
     "full_name": "Alec Pierce",
     "position": "WR",
     "report_status": "IR"
@@ -580,36 +610,6 @@
     "full_name": "Bryce Boettcher",
     "position": "LB",
     "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Jerry Tillery",
-    "position": "DT",
-    "report_status": "OUT"
-   },
-   {
-    "team": "IND",
-    "full_name": "Jalen Travis",
-    "position": "OT",
-    "report_status": "OUT"
-   },
-   {
-    "team": "IND",
-    "full_name": "Charvarius Ward",
-    "position": "CB",
-    "report_status": "OUT"
-   },
-   {
-    "team": "IND",
-    "full_name": "Will Mallory",
-    "position": "TE",
-    "report_status": "OUT"
-   },
-   {
-    "team": "IND",
-    "full_name": "Seth McGowan",
-    "position": "RB",
-    "report_status": "OUT"
    },
    {
     "team": "IND",
@@ -652,22 +652,22 @@
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-08T11:20:11+00:00"
+  "checked": "2026-12-08T22:34:46+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261208T111952Z.json",
-  "games": 15,
+  "snapshot": "odds_20261208T223431Z.json",
+  "games": 31,
   "books_seen": {
-   "draftkings": 15,
-   "fanduel": 15,
-   "betonlineag": 14,
-   "lowvig": 14,
-   "betrivers": 15,
-   "novig": 15,
+   "draftkings": 31,
+   "fanduel": 31,
+   "betonlineag": 31,
+   "lowvig": 31,
+   "betrivers": 31,
+   "novig": 31,
    "prophetx": 15,
    "betmgm": 15,
-   "pinnacle": 14,
+   "pinnacle": 15,
    "hardrockbet": 15
   },
   "configured_missing": []
