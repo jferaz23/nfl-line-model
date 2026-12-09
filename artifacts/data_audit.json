@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08T22:34:36+00:00",
+ "built": "2026-12-09T07:11:48+00:00",
  "scores": {
   "ok": true,
   "games": 3221,
@@ -402,261 +402,27 @@
   ]
  },
  "injuries": {
-  "ok": false,
+  "ok": true,
   "listings": 750,
-  "not_active": 178,
-  "matched_share": 0.863,
+  "not_active": 171,
+  "matched_share": 0.999,
   "unmatched": [
-   {
-    "team": "BAL",
-    "full_name": "Nnamdi Madubuike",
-    "position": "DT",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Jaylinn Hawkins",
-    "position": "S",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Olaivavega Ioane",
-    "position": "G",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Roquan Smith",
-    "position": "LB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "T.J. Tampa",
-    "position": "CB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Ethan Burke",
-    "position": "LB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Mike Green",
-    "position": "LB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Josh Cuevas",
-    "position": "TE",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Ja'Kobi Lane",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Devontez Walker",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Rashod Bateman",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Matt Hibner",
-    "position": "TE",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Riley Patterson",
-    "position": "PK",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Tyler Loop",
-    "position": "PK",
-    "report_status": "IR"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Lamar Jackson",
-    "position": "QB",
-    "report_status": "IR"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Aeneas Peebles",
-    "position": "DT",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Adam Randall",
-    "position": "RB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Chandler Rivers",
-    "position": "CB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Mark Andrews",
-    "position": "TE",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Justice Hill",
-    "position": "RB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Jacoby Brissett",
-    "position": "QB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Zay Flowers",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Derrick Henry",
-    "position": "RB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Marlon Humphrey",
-    "position": "CB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "BAL",
-    "full_name": "Elijah Sarratt",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
    {
     "team": "BUF",
     "full_name": "Mike Danna",
     "position": "DE",
     "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Jerry Tillery",
-    "position": "DT",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Jalen Travis",
-    "position": "OT",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Charvarius Ward",
-    "position": "CB",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Will Mallory",
-    "position": "TE",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Seth McGowan",
-    "position": "RB",
-    "report_status": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Alec Pierce",
-    "position": "WR",
-    "report_status": "IR"
-   },
-   {
-    "team": "IND",
-    "full_name": "Anthony Richardson Sr.",
-    "position": "QB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Bryce Boettcher",
-    "position": "LB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Ashton Dulin",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Deion Burks",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "DJ Giddens",
-    "position": "RB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Anthony Gould",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Laquon Treadwell",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "IND",
-    "full_name": "Spencer Shrader",
-    "position": "PK",
-    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 103,
+  "n_unmatched": 1,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-08T22:34:46+00:00"
+  "checked": "2026-12-09T07:11:58+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261208T223431Z.json",
+  "snapshot": "odds_20261209T071141Z.json",
   "games": 31,
   "books_seen": {
    "draftkings": 31,
