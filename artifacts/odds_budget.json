@@ -1,13 +1,13 @@
 {
- "remaining": 440,
+ "remaining": 437,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2026-12-09T17:29:53-05:00",
- "last_api_run": "2026-12-09T22:29:07+00:00",
- "last_model_run": "2026-12-09T22:29:07+00:00",
+ "remaining_at": "2026-12-10T05:44:20-05:00",
+ "last_api_run": "2026-12-10T10:43:22+00:00",
+ "last_model_run": "2026-12-10T10:43:22+00:00",
  "last_decision": {
-  "at": "2026-12-09T22:29:07+00:00",
+  "at": "2026-12-10T10:43:22+00:00",
   "mode": "api",
-  "reason": "mandatory: Wednesday injury report"
+  "reason": "paced: every 5.3 h to last the month (440 credits left)"
  },
  "done": [
   "injury-2026-09-30",

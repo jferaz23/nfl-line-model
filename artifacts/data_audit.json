@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09T22:29:58+00:00",
+ "built": "2026-12-10T10:44:27+00:00",
  "scores": {
   "ok": true,
   "games": 3221,
@@ -404,31 +404,25 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 203,
-  "matched_share": 0.997,
+  "not_active": 221,
+  "matched_share": 0.999,
   "unmatched": [
    {
     "team": "BUF",
     "full_name": "Mike Danna",
     "position": "DE",
     "report_status": "ACTIVE"
-   },
-   {
-    "team": "PHI",
-    "full_name": "Tariq Castro-Fields",
-    "position": "CB",
-    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 2,
+  "n_unmatched": 1,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-09T22:30:08+00:00"
+  "checked": "2026-12-10T10:44:41+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261209T222953Z.json",
+  "snapshot": "odds_20261210T104420Z.json",
   "games": 31,
   "books_seen": {
    "draftkings": 31,
