@@ -1,13 +1,13 @@
 {
- "remaining": 434,
+ "remaining": 431,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2026-12-10T22:56:21-05:00",
- "last_api_run": "2026-12-11T03:55:14+00:00",
- "last_model_run": "2026-12-11T03:55:14+00:00",
+ "remaining_at": "2026-12-11T15:35:39-05:00",
+ "last_api_run": "2026-12-11T20:34:39+00:00",
+ "last_model_run": "2026-12-11T20:34:39+00:00",
  "last_decision": {
-  "at": "2026-12-11T03:55:14+00:00",
+  "at": "2026-12-11T20:34:39+00:00",
   "mode": "api",
-  "reason": "paced: every 5.1 h to last the month (437 credits left)"
+  "reason": "paced: every 5.0 h to last the month (434 credits left)"
  },
  "done": [
   "injury-2026-09-30",
