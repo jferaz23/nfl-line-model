@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T10:44:27+00:00",
+ "built": "2026-12-11T03:56:30+00:00",
  "scores": {
   "ok": true,
   "games": 3221,
@@ -404,37 +404,43 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 221,
-  "matched_share": 0.999,
+  "not_active": 226,
+  "matched_share": 0.997,
   "unmatched": [
    {
     "team": "BUF",
     "full_name": "Mike Danna",
     "position": "DE",
     "report_status": "ACTIVE"
+   },
+   {
+    "team": "MIA",
+    "full_name": "Tyrique Stevenson Sr.",
+    "position": "CB",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 1,
+  "n_unmatched": 2,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-10T10:44:41+00:00"
+  "checked": "2026-12-11T03:56:43+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261210T104420Z.json",
-  "games": 31,
+  "snapshot": "odds_20261211T035621Z.json",
+  "games": 29,
   "books_seen": {
-   "draftkings": 31,
-   "fanduel": 31,
-   "betonlineag": 31,
-   "lowvig": 31,
-   "betrivers": 31,
-   "novig": 31,
-   "prophetx": 15,
+   "draftkings": 29,
+   "fanduel": 29,
+   "betrivers": 29,
+   "novig": 29,
+   "prophetx": 16,
    "betmgm": 15,
    "pinnacle": 15,
-   "hardrockbet": 15
+   "hardrockbet": 15,
+   "lowvig": 28,
+   "betonlineag": 28
   },
   "configured_missing": []
  }
