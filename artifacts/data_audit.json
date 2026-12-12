@@ -1,5 +1,5 @@
 {
- "built": "2026-12-11T20:35:46+00:00",
+ "built": "2026-12-12T10:46:48+00:00",
  "scores": {
   "ok": true,
   "games": 3222,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 700,
-  "not_active": 197,
+  "not_active": 157,
   "matched_share": 0.997,
   "unmatched": [
    {
@@ -421,14 +421,135 @@
    }
   ],
   "n_unmatched": 2,
-  "status_disagreements": [],
-  "n_status_disagree": 0,
+  "status_disagreements": [
+   {
+    "team": "ATL",
+    "player": "Samson Ebukam",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "BAL",
+    "player": "Tyler Loop",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "BAL",
+    "player": "Bilhal Kone",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CAR",
+    "player": "Ikem Ekwonu",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CHI",
+    "player": "Josh Blackwell",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "CHI",
+    "player": "Hayden Large",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "DEN",
+    "player": "Eyioma Uwazurike",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "DET",
+    "player": "Isiah Pacheco",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "GB",
+    "player": "Jacob Monk",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "GB",
+    "player": "Collin Oliver",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "IND",
+    "player": "Micheal Clemons",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "KC",
+    "player": "L'Jarius Sneed",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "MIA",
+    "player": "Malik Willis",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "MIA",
+    "player": "Trey Moore",
+    "espn": "IR",
+    "league": "DOUBTFUL"
+   },
+   {
+    "team": "NO",
+    "player": "CJ Donaldson",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "NYG",
+    "player": "Tyrone Tracy Jr.",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NYG",
+    "player": "Korie Black",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NYJ",
+    "player": "Anez Cooper",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "PHI",
+    "player": "Tank Bigsby",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TEN",
+    "player": "Jackson Slater",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   }
+  ],
+  "n_status_disagree": 20,
   "qb_flags": [],
-  "checked": "2026-12-11T20:35:58+00:00"
+  "checked": "2026-12-12T10:46:57+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261211T203539Z.json",
+  "snapshot": "odds_20261212T104632Z.json",
   "games": 30,
   "books_seen": {
    "draftkings": 30,
