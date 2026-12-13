@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13T02:37:55+00:00",
+ "built": "2026-12-13T16:42:41+00:00",
  "scores": {
   "ok": true,
   "games": 3222,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 700,
-  "not_active": 151,
+  "not_active": 163,
   "matched_share": 0.997,
   "unmatched": [
    {
@@ -432,6 +432,12 @@
     "team": "BAL",
     "player": "Bilhal Kone",
     "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CAR",
+    "player": "Darren Waller",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
@@ -519,6 +525,12 @@
     "league": "QUESTIONABLE"
    },
    {
+    "team": "TB",
+    "player": "Chris Godwin Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "TEN",
     "player": "Jackson Slater",
     "espn": "IR",
@@ -531,21 +543,21 @@
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 18,
+  "n_status_disagree": 20,
   "qb_flags": [],
-  "checked": "2026-12-13T02:38:05+00:00"
+  "checked": "2026-12-13T16:42:51+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261213T023749Z.json",
-  "games": 30,
+  "snapshot": "odds_20261213T164231Z.json",
+  "games": 29,
   "books_seen": {
-   "draftkings": 30,
-   "fanduel": 30,
-   "lowvig": 30,
-   "betonlineag": 30,
-   "betrivers": 30,
-   "novig": 30,
+   "draftkings": 29,
+   "fanduel": 29,
+   "lowvig": 14,
+   "betonlineag": 14,
+   "betrivers": 29,
+   "novig": 29,
    "prophetx": 17,
    "hardrockbet": 14,
    "betmgm": 14,
