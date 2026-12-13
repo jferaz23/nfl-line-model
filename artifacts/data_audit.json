@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T10:46:48+00:00",
+ "built": "2026-12-13T02:37:55+00:00",
  "scores": {
   "ok": true,
   "games": 3222,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 700,
-  "not_active": 157,
+  "not_active": 151,
   "matched_share": 0.997,
   "unmatched": [
    {
@@ -422,12 +422,6 @@
   ],
   "n_unmatched": 2,
   "status_disagreements": [
-   {
-    "team": "ATL",
-    "player": "Samson Ebukam",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
    {
     "team": "BAL",
     "player": "Tyler Loop",
@@ -448,33 +442,27 @@
    },
    {
     "team": "CHI",
-    "player": "Josh Blackwell",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "CHI",
     "player": "Hayden Large",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
    {
-    "team": "DEN",
-    "player": "Eyioma Uwazurike",
+    "team": "CHI",
+    "player": "Josh Blackwell",
     "espn": "IR",
-    "league": "QUESTIONABLE"
+    "league": "OUT"
    },
    {
     "team": "DET",
-    "player": "Isiah Pacheco",
+    "player": "Joe Bachie",
     "espn": "IR",
-    "league": "QUESTIONABLE"
+    "league": "OUT"
    },
    {
-    "team": "GB",
-    "player": "Jacob Monk",
+    "team": "DET",
+    "player": "Penei Sewell",
     "espn": "IR",
-    "league": "QUESTIONABLE"
+    "league": "OUT"
    },
    {
     "team": "GB",
@@ -486,6 +474,12 @@
     "team": "IND",
     "player": "Micheal Clemons",
     "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "IND",
+    "player": "Seth McGowan",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
@@ -514,12 +508,6 @@
    },
    {
     "team": "NYG",
-    "player": "Tyrone Tracy Jr.",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYG",
     "player": "Korie Black",
     "espn": "IR",
     "league": "QUESTIONABLE"
@@ -531,25 +519,25 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "PHI",
-    "player": "Tank Bigsby",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
     "team": "TEN",
     "player": "Jackson Slater",
     "espn": "IR",
     "league": "QUESTIONABLE"
+   },
+   {
+    "team": "WAS",
+    "player": "Luke McCaffrey",
+    "espn": "IR",
+    "league": "OUT"
    }
   ],
-  "n_status_disagree": 20,
+  "n_status_disagree": 18,
   "qb_flags": [],
-  "checked": "2026-12-12T10:46:57+00:00"
+  "checked": "2026-12-13T02:38:05+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261212T104632Z.json",
+  "snapshot": "odds_20261213T023749Z.json",
   "games": 30,
   "books_seen": {
    "draftkings": 30,
@@ -558,7 +546,7 @@
    "betonlineag": 30,
    "betrivers": 30,
    "novig": 30,
-   "prophetx": 15,
+   "prophetx": 17,
    "hardrockbet": 14,
    "betmgm": 14,
    "pinnacle": 14
