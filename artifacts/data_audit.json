@@ -1,9 +1,9 @@
 {
- "built": "2026-12-13T16:42:41+00:00",
+ "built": "2026-12-14T06:48:16+00:00",
  "scores": {
   "ok": true,
-  "games": 3222,
-  "matched": 3222,
+  "games": 3235,
+  "matched": 3235,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,13 +12,13 @@
  },
  "lines": {
   "ok": true,
-  "games": 3222,
+  "games": 3235,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
   "favorite_disagree": [],
   "n_favorite_disagree": 0,
-  "spread_result_corr": 0.443,
+  "spread_result_corr": 0.442,
   "moneyline_entry_errors": [
    "2015_01_KC_HOU",
    "2015_15_TB_STL",
@@ -403,165 +403,31 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 700,
-  "not_active": 163,
-  "matched_share": 0.997,
-  "unmatched": [
-   {
-    "team": "BUF",
-    "full_name": "Mike Danna",
-    "position": "DE",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "MIA",
-    "full_name": "Tyrique Stevenson Sr.",
-    "position": "CB",
-    "report_status": "ACTIVE"
-   }
-  ],
-  "n_unmatched": 2,
-  "status_disagreements": [
-   {
-    "team": "BAL",
-    "player": "Tyler Loop",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "BAL",
-    "player": "Bilhal Kone",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CAR",
-    "player": "Darren Waller",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CAR",
-    "player": "Ikem Ekwonu",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CHI",
-    "player": "Hayden Large",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CHI",
-    "player": "Josh Blackwell",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "DET",
-    "player": "Joe Bachie",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "DET",
-    "player": "Penei Sewell",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "GB",
-    "player": "Collin Oliver",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "IND",
-    "player": "Micheal Clemons",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "player": "Seth McGowan",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "KC",
-    "player": "L'Jarius Sneed",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "MIA",
-    "player": "Malik Willis",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "MIA",
-    "player": "Trey Moore",
-    "espn": "IR",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "NO",
-    "player": "CJ Donaldson",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "NYG",
-    "player": "Korie Black",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYJ",
-    "player": "Anez Cooper",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TB",
-    "player": "Chris Godwin Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "Jackson Slater",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "WAS",
-    "player": "Luke McCaffrey",
-    "espn": "IR",
-    "league": "OUT"
-   }
-  ],
-  "n_status_disagree": 20,
+  "listings": 50,
+  "not_active": 9,
+  "matched_share": 1.0,
+  "unmatched": [],
+  "n_unmatched": 0,
+  "status_disagreements": [],
+  "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-13T16:42:51+00:00"
+  "checked": "2026-12-14T06:48:29+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261213T164231Z.json",
-  "games": 29,
+  "snapshot": "odds_20261214T064811Z.json",
+  "games": 17,
   "books_seen": {
-   "draftkings": 29,
-   "fanduel": 29,
-   "lowvig": 14,
-   "betonlineag": 14,
-   "betrivers": 29,
-   "novig": 29,
-   "prophetx": 17,
-   "hardrockbet": 14,
-   "betmgm": 14,
-   "pinnacle": 14
+   "draftkings": 17,
+   "fanduel": 17,
+   "lowvig": 15,
+   "betonlineag": 15,
+   "betrivers": 15,
+   "novig": 17,
+   "betmgm": 17,
+   "hardrockbet": 17,
+   "prophetx": 1,
+   "pinnacle": 12
   },
   "configured_missing": []
  }
