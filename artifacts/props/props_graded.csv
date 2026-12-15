@@ -699,6 +699,10 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,14,Malik Nabers,NYG,rec_yds,under,61.5,52.9,-0.35,,green,66.0,L,,-1.0,
 2026,14,Emanuel Wilson,SEA,rush_yds,over,24.5,62.9,1.64,over,,72.0,W,,0.8695652173913043,
 2026,14,Bucky Irving,TB,rush_yds,under,88.5,71.6,-0.72,under,top,48.0,W,,0.8695652173913043,
+2026,14,Khalil Shakir,BUF,rec_yds,over,44.5,59.2,0.59,over,,68.0,W,,0.8695652173913043,
+2026,14,Josh Jacobs,GB,rush_yds,under,55.5,41.2,-0.61,under,top,76.0,L,,-1.0,
+2026,14,Tucker Kraft,GB,receptions,under,3.5,2.8,-0.38,,top,4.0,L,,-1.0,
+2026,14,Josh Jacobs,GB,receptions,under,3.5,2.4,-0.64,receptions,top,3.0,W,,0.8695652173913043,
 2026,14,Cam Skattebo,NYG,rush_yds,over,33.5,50.0,0.7,over,,45.0,W,,0.8695652173913043,
 2026,14,Tory Horton,SEA,receptions,over,0.5,1.9,0.75,receptions,green,0.0,L,,-1.0,
 2026,14,Tory Horton,SEA,rec_yds,over,5.5,22.0,0.66,over,,0.0,L,,-1.0,
@@ -754,3 +758,11 @@ season,week,player,team,market,side,line,proj,z,category,tier,actual,result,pric
 2026,14,Evan Engram,DEN,receptions,under,2.5,1.9,-0.33,,top,1.0,W,,0.8695652173913043,
 2026,14,Geno Smith,NYJ,pass_tds,under,1.5,1.0,-0.55,pass_tds,,1.0,W,,0.8695652173913043,
 2026,14,Jayden Daniels,WAS,pass_tds,under,1.5,1.0,-0.55,pass_tds,,1.0,W,,0.8695652173913043,
+2026,14,Josh Cameron,JAX,receptions,under,3.5,2.6,-0.51,receptions,,5.0,L,-162.0,-1.0,-1.0
+2026,14,Mason Rudolph,PIT,pass_tds,over,0.5,0.9,0.46,pass_tds,,0.0,L,-206.0,-1.0,-1.0
+2026,14,Darnell Washington,PIT,receptions,over,1.5,1.9,0.22,,top,1.0,L,119.0,-1.0,-1.0
+2026,14,Germie Bernard,PIT,receptions,over,2.5,2.9,0.22,,top,3.0,W,110.0,0.8695652173913043,1.1
+2026,14,Michael Pittman,PIT,receptions,over,1.5,2.3,0.45,,top,1.0,L,109.0,-1.0,-1.0
+2026,14,Jakobi Meyers,JAX,receptions,under,4.5,4.4,-0.06,,top,9.0,L,107.0,-1.0,-1.0
+2026,14,Brian Thomas Jr.,JAX,receptions,over,1.5,1.9,0.22,,green,1.0,L,-102.0,-1.0,-1.0
+2026,14,Rico Dowdle,PIT,rush_yds,under,31.5,24.7,-0.29,,top,8.0,W,-110.0,0.8695652173913043,0.9090909090909091
