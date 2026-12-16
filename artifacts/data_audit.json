@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T23:41:50+00:00",
+ "built": "2026-12-16T10:19:55+00:00",
  "scores": {
   "ok": true,
   "games": 3236,
@@ -404,31 +404,37 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 191,
-  "matched_share": 0.998,
+  "not_active": 197,
+  "matched_share": 0.996,
   "unmatched": [
-   {
-    "team": "BUF",
-    "full_name": "Mike Danna",
-    "position": "DE",
-    "report_status": "ACTIVE"
-   },
    {
     "team": "HOU",
     "full_name": "Christian Barmore",
     "position": "DT",
     "report_status": "ACTIVE"
+   },
+   {
+    "team": "PHI",
+    "full_name": "A.J. Epenesa",
+    "position": "DE",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "TEN",
+    "full_name": "DeMonte Capehart",
+    "position": "DT",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 2,
+  "n_unmatched": 3,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-15T23:41:59+00:00"
+  "checked": "2026-12-16T10:20:10+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261215T234140Z.json",
+  "snapshot": "odds_20261216T101946Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
