@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T07:39:43+00:00",
+ "built": "2026-12-17T14:39:51+00:00",
  "scores": {
   "ok": true,
   "games": 3236,
@@ -55,7 +55,7 @@
     "espn_venue": "State Farm Stadium",
     "espn_grass": true,
     "espn_indoor": true,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -66,7 +66,7 @@
     "espn_venue": "Mercedes-Benz Stadium",
     "espn_grass": false,
     "espn_indoor": true,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -77,7 +77,7 @@
     "espn_venue": "M&T Bank Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -88,7 +88,7 @@
     "espn_venue": "Highmark Stadium (Old)",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",a_turf,grass",
+    "nflverse_surface": "a_turf,grass",
     "espn_current": true
    },
    {
@@ -99,7 +99,7 @@
     "espn_venue": "Bank of America Stadium",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -110,7 +110,7 @@
     "espn_venue": "Soldier Field",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -121,7 +121,7 @@
     "espn_venue": "Paycor Stadium",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -132,7 +132,7 @@
     "espn_venue": "Huntington Bank Field",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -143,7 +143,7 @@
     "espn_venue": "AT&T Stadium",
     "espn_grass": false,
     "espn_indoor": true,
-    "nflverse_surface": ",matrixturf",
+    "nflverse_surface": "matrixturf",
     "espn_current": true
    },
    {
@@ -154,7 +154,7 @@
     "espn_venue": "Empower Field at Mile High",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -165,7 +165,7 @@
     "espn_venue": "Ford Field",
     "espn_grass": false,
     "espn_indoor": true,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -176,7 +176,7 @@
     "espn_venue": "Lambeau Field",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -187,7 +187,7 @@
     "espn_venue": "Reliant Stadium",
     "espn_grass": false,
     "espn_indoor": true,
-    "nflverse_surface": ",astroturf",
+    "nflverse_surface": "astroturf",
     "espn_current": true
    },
    {
@@ -198,7 +198,7 @@
     "espn_venue": "Lucas Oil Stadium",
     "espn_grass": false,
     "espn_indoor": true,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -209,7 +209,7 @@
     "espn_venue": "EverBank Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -220,7 +220,7 @@
     "espn_venue": "Arrowhead Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -231,7 +231,7 @@
     "espn_venue": "Allegiant Stadium",
     "espn_grass": true,
     "espn_indoor": true,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -242,7 +242,7 @@
     "espn_venue": "Dignity Health Sports Park",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",matrixturf",
+    "nflverse_surface": "matrixturf",
     "espn_current": false
    },
    {
@@ -253,7 +253,7 @@
     "espn_venue": "Los Angeles Memorial Coliseum",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",matrixturf",
+    "nflverse_surface": "matrixturf",
     "espn_current": false
    },
    {
@@ -264,7 +264,7 @@
     "espn_venue": "Hard Rock Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -275,7 +275,7 @@
     "espn_venue": "U.S. Bank Stadium",
     "espn_grass": false,
     "espn_indoor": true,
-    "nflverse_surface": ",sportturf",
+    "nflverse_surface": "sportturf",
     "espn_current": true
    },
    {
@@ -286,7 +286,7 @@
     "espn_venue": "Gillette Stadium",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -297,7 +297,7 @@
     "espn_venue": "Caesars Superdome",
     "espn_grass": false,
     "espn_indoor": true,
-    "nflverse_surface": ",sportturf",
+    "nflverse_surface": "sportturf",
     "espn_current": true
    },
    {
@@ -308,7 +308,7 @@
     "espn_venue": "MetLife Stadium",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -319,7 +319,7 @@
     "espn_venue": "MetLife Stadium",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -330,7 +330,7 @@
     "espn_venue": "Lincoln Financial Field",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -341,7 +341,7 @@
     "espn_venue": "Acrisure Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -352,7 +352,7 @@
     "espn_venue": "Levi's Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -363,7 +363,7 @@
     "espn_venue": "Lumen Field",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",fieldturf",
+    "nflverse_surface": "fieldturf",
     "espn_current": true
    },
    {
@@ -374,7 +374,7 @@
     "espn_venue": "Raymond James Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -385,7 +385,7 @@
     "espn_venue": "Nissan Stadium",
     "espn_grass": false,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    },
    {
@@ -396,7 +396,7 @@
     "espn_venue": "Northwest Stadium",
     "espn_grass": true,
     "espn_indoor": false,
-    "nflverse_surface": ",grass",
+    "nflverse_surface": "grass",
     "espn_current": true
    }
   ]
@@ -418,11 +418,11 @@
   ],
   "n_status_disagree": 1,
   "qb_flags": [],
-  "checked": "2026-12-17T07:39:52+00:00"
+  "checked": "2026-12-17T14:40:04+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261217T073936Z.json",
+  "snapshot": "odds_20261217T143943Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
