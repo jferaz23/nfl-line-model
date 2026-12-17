@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T19:23:57+00:00",
+ "built": "2026-12-17T22:59:12+00:00",
  "scores": {
   "ok": true,
   "games": 3236,
@@ -404,25 +404,18 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 241,
+  "not_active": 246,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
-  "status_disagreements": [
-   {
-    "team": "LAC",
-    "player": "Derwin James Jr.",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   }
-  ],
-  "n_status_disagree": 1,
+  "status_disagreements": [],
+  "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-17T19:24:06+00:00"
+  "checked": "2026-12-17T22:59:24+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261217T192347Z.json",
+  "snapshot": "odds_20261217T225907Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
@@ -432,7 +425,7 @@
    "novig": 32,
    "betrivers": 32,
    "prophetx": 16,
-   "betmgm": 16,
+   "betmgm": 20,
    "hardrockbet": 16,
    "pinnacle": 16
   },
