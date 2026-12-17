@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T01:23:57+00:00",
+ "built": "2026-12-17T07:39:43+00:00",
  "scores": {
   "ok": true,
   "games": 3236,
@@ -404,37 +404,25 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 233,
-  "matched_share": 0.996,
-  "unmatched": [
+  "not_active": 240,
+  "matched_share": 1.0,
+  "unmatched": [],
+  "n_unmatched": 0,
+  "status_disagreements": [
    {
-    "team": "HOU",
-    "full_name": "Christian Barmore",
-    "position": "DT",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "PHI",
-    "full_name": "A.J. Epenesa",
-    "position": "DE",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "TEN",
-    "full_name": "DeMonte Capehart",
-    "position": "DT",
-    "report_status": "ACTIVE"
+    "team": "LAC",
+    "player": "Derwin James Jr.",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
    }
   ],
-  "n_unmatched": 3,
-  "status_disagreements": [],
-  "n_status_disagree": 0,
+  "n_status_disagree": 1,
   "qb_flags": [],
-  "checked": "2026-12-17T01:24:13+00:00"
+  "checked": "2026-12-17T07:39:52+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261217T012350Z.json",
+  "snapshot": "odds_20261217T073936Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
