@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T18:53:28+00:00",
+ "built": "2026-12-19T20:41:12+00:00",
  "scores": {
   "ok": true,
   "games": 3237,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 177,
+  "not_active": 168,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
@@ -470,6 +470,12 @@
     "league": "OUT"
    },
    {
+    "team": "DET",
+    "player": "DeAndre Carter",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "GB",
     "player": "Collin Oliver",
     "espn": "IR",
@@ -486,12 +492,6 @@
     "player": "Will Mallory",
     "espn": "IR",
     "league": "OUT"
-   },
-   {
-    "team": "NYJ",
-    "player": "Max Mitchell",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
    },
    {
     "team": "NYJ",
@@ -520,11 +520,11 @@
   ],
   "n_status_disagree": 18,
   "qb_flags": [],
-  "checked": "2026-12-19T18:53:37+00:00"
+  "checked": "2026-12-19T20:41:21+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261219T185319Z.json",
+  "snapshot": "odds_20261219T204105Z.json",
   "games": 31,
   "books_seen": {
    "draftkings": 31,
