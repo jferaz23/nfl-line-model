@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T11:13:45+00:00",
+ "built": "2026-12-20T16:12:55+00:00",
  "scores": {
   "ok": true,
   "games": 3239,
@@ -531,6 +531,12 @@
     "league": "OUT"
    },
    {
+    "team": "PIT",
+    "player": "Chris Boswell",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "TEN",
     "player": "Tommy Townsend",
     "espn": "IR",
@@ -555,13 +561,13 @@
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 23,
+  "n_status_disagree": 24,
   "qb_flags": [],
-  "checked": "2026-12-20T11:13:57+00:00"
+  "checked": "2026-12-20T16:13:05+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261220T111339Z.json",
+  "snapshot": "odds_20261220T161249Z.json",
   "games": 29,
   "books_seen": {
    "draftkings": 29,
