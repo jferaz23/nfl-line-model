@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T20:41:12+00:00",
+ "built": "2026-12-20T00:01:34+00:00",
  "scores": {
   "ok": true,
   "games": 3237,
@@ -404,10 +404,17 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 168,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
+  "not_active": 175,
+  "matched_share": 0.999,
+  "unmatched": [
+   {
+    "team": "PIT",
+    "full_name": "Michael Badgley",
+    "position": "PK",
+    "report_status": "ACTIVE"
+   }
+  ],
+  "n_unmatched": 1,
   "status_disagreements": [
    {
     "team": "ARI",
@@ -416,22 +423,16 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "ATL",
-    "player": "Brian Robinson Jr.",
+    "team": "BAL",
+    "player": "Devontez Walker",
     "espn": "IR",
-    "league": "QUESTIONABLE"
+    "league": "OUT"
    },
    {
     "team": "BAL",
     "player": "Trey Hendrickson",
     "espn": "IR",
     "league": "OUT"
-   },
-   {
-    "team": "BAL",
-    "player": "Tyler Loop",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
    },
    {
     "team": "CAR",
@@ -446,14 +447,26 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "CHI",
-    "player": "Coby Bryant",
+    "team": "CAR",
+    "player": "Feleipe Franks",
     "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "CHI",
+    "player": "Austin Booker",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
     "team": "CHI",
-    "player": "Hayden Large",
+    "player": "Ozzy Trapilo",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "CHI",
+    "player": "Coby Bryant",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
@@ -465,15 +478,21 @@
    },
    {
     "team": "DET",
+    "player": "DeAndre Carter",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "DET",
     "player": "Thomas Harper",
     "espn": "IR",
     "league": "OUT"
    },
    {
-    "team": "DET",
-    "player": "DeAndre Carter",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
+    "team": "GB",
+    "player": "Karl Brooks",
+    "espn": "IR",
+    "league": "OUT"
    },
    {
     "team": "GB",
@@ -512,31 +531,31 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "TEN",
-    "player": "Peter Skoronski",
+    "team": "WAS",
+    "player": "Dyami Brown",
     "espn": "IR",
-    "league": "QUESTIONABLE"
+    "league": "OUT"
    }
   ],
-  "n_status_disagree": 18,
+  "n_status_disagree": 20,
   "qb_flags": [],
-  "checked": "2026-12-19T20:41:21+00:00"
+  "checked": "2026-12-20T00:01:42+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261219T204105Z.json",
-  "games": 31,
+  "snapshot": "odds_20261220T000124Z.json",
+  "games": 29,
   "books_seen": {
-   "draftkings": 31,
-   "fanduel": 31,
-   "betonlineag": 29,
-   "lowvig": 29,
-   "novig": 31,
-   "betrivers": 31,
-   "prophetx": 19,
-   "betmgm": 19,
+   "draftkings": 29,
+   "fanduel": 29,
+   "novig": 29,
+   "betrivers": 29,
+   "prophetx": 18,
+   "betmgm": 17,
    "hardrockbet": 15,
-   "pinnacle": 15
+   "pinnacle": 15,
+   "betonlineag": 24,
+   "lowvig": 24
   },
   "configured_missing": []
  }
