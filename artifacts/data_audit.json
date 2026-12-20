@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T05:42:17+00:00",
+ "built": "2026-12-20T11:13:45+00:00",
  "scores": {
   "ok": true,
   "games": 3239,
@@ -501,8 +501,20 @@
     "league": "OUT"
    },
    {
+    "team": "KC",
+    "player": "L'Jarius Sneed",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "MIA",
     "player": "Trey Moore",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NE",
+    "player": "TreVeyon Henderson",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
@@ -543,24 +555,24 @@
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 21,
+  "n_status_disagree": 23,
   "qb_flags": [],
-  "checked": "2026-12-20T05:42:30+00:00"
+  "checked": "2026-12-20T11:13:57+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261220T054210Z.json",
+  "snapshot": "odds_20261220T111339Z.json",
   "games": 29,
   "books_seen": {
    "draftkings": 29,
-   "fanduel": 27,
+   "fanduel": 29,
    "betonlineag": 23,
    "lowvig": 23,
    "novig": 29,
-   "betrivers": 26,
+   "betrivers": 29,
    "prophetx": 19,
    "betmgm": 13,
-   "hardrockbet": 13,
+   "hardrockbet": 17,
    "pinnacle": 13
   },
   "configured_missing": []
