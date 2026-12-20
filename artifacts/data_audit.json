@@ -1,9 +1,9 @@
 {
- "built": "2026-12-20T00:03:35+00:00",
+ "built": "2026-12-20T05:42:17+00:00",
  "scores": {
   "ok": true,
-  "games": 3237,
-  "matched": 3237,
+  "games": 3239,
+  "matched": 3239,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3237,
+  "games": 3239,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,9 +403,9 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 750,
-  "not_active": 179,
-  "matched_share": 0.999,
+  "listings": 650,
+  "not_active": 145,
+  "matched_share": 0.998,
   "unmatched": [
    {
     "team": "PIT",
@@ -424,6 +424,12 @@
    },
    {
     "team": "BAL",
+    "player": "Bilhal Kone",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "BAL",
     "player": "Devontez Walker",
     "espn": "IR",
     "league": "OUT"
@@ -435,21 +441,9 @@
     "league": "OUT"
    },
    {
-    "team": "BUF",
-    "player": "Greg Rousseau",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
     "team": "CAR",
     "player": "Ikem Ekwonu",
     "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CAR",
-    "player": "Jaycee Horn",
-    "espn": "IR",
     "league": "QUESTIONABLE"
    },
    {
@@ -459,20 +453,8 @@
     "league": "OUT"
    },
    {
-    "team": "CHI",
-    "player": "Austin Booker",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CHI",
-    "player": "Ozzy Trapilo",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "CHI",
-    "player": "Coby Bryant",
+    "team": "CAR",
+    "player": "Jaycee Horn",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
@@ -519,6 +501,18 @@
     "league": "OUT"
    },
    {
+    "team": "MIA",
+    "player": "Trey Moore",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NYG",
+    "player": "Korie Black",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "NYJ",
     "player": "Anez Cooper",
     "espn": "IR",
@@ -527,6 +521,12 @@
    {
     "team": "TEN",
     "player": "Tommy Townsend",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TEN",
+    "player": "Jackson Slater",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
@@ -545,23 +545,23 @@
   ],
   "n_status_disagree": 21,
   "qb_flags": [],
-  "checked": "2026-12-20T00:03:46+00:00"
+  "checked": "2026-12-20T05:42:30+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261220T000327Z.json",
+  "snapshot": "odds_20261220T054210Z.json",
   "games": 29,
   "books_seen": {
    "draftkings": 29,
-   "fanduel": 29,
+   "fanduel": 27,
+   "betonlineag": 23,
+   "lowvig": 23,
    "novig": 29,
-   "betrivers": 29,
-   "prophetx": 18,
-   "betmgm": 17,
-   "hardrockbet": 15,
-   "pinnacle": 15,
-   "betonlineag": 24,
-   "lowvig": 24
+   "betrivers": 26,
+   "prophetx": 19,
+   "betmgm": 13,
+   "hardrockbet": 13,
+   "pinnacle": 13
   },
   "configured_missing": []
  }
