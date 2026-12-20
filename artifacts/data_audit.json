@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T16:12:55+00:00",
+ "built": "2026-12-20T19:46:07+00:00",
  "scores": {
   "ok": true,
   "games": 3239,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 650,
-  "not_active": 145,
+  "not_active": 205,
   "matched_share": 0.998,
   "unmatched": [
    {
@@ -416,6 +416,18 @@
   ],
   "n_unmatched": 1,
   "status_disagreements": [
+   {
+    "team": "ARI",
+    "player": "Wydett Williams Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "ARI",
+    "player": "Teagan Quitoriano",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
    {
     "team": "ARI",
     "player": "Jeremiyah Love",
@@ -439,6 +451,12 @@
     "player": "Trey Hendrickson",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "CAR",
+    "player": "Darren Waller",
+    "espn": "OUT",
+    "league": "DOUBTFUL"
    },
    {
     "team": "CAR",
@@ -478,6 +496,12 @@
    },
    {
     "team": "GB",
+    "player": "Aaron Banks",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "GB",
     "player": "Karl Brooks",
     "espn": "IR",
     "league": "OUT"
@@ -495,15 +519,45 @@
     "league": "OUT"
    },
    {
+    "team": "HOU",
+    "player": "Logan Hall",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "HOU",
+    "player": "Jake Hansen",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "IND",
     "player": "Will Mallory",
     "espn": "IR",
     "league": "OUT"
    },
    {
+    "team": "JAX",
+    "player": "Kaevon Merriweather",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "KC",
     "player": "L'Jarius Sneed",
     "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "MIA",
+    "player": "Dante Trader Jr.",
+    "espn": "OUT",
+    "league": "DOUBTFUL"
+   },
+   {
+    "team": "MIA",
+    "player": "Ollie Gordon II",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
@@ -561,25 +615,25 @@
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 24,
+  "n_status_disagree": 33,
   "qb_flags": [],
-  "checked": "2026-12-20T16:13:05+00:00"
+  "checked": "2026-12-20T19:46:19+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261220T161249Z.json",
-  "games": 29,
+  "snapshot": "odds_20261220T194601Z.json",
+  "games": 13,
   "books_seen": {
-   "draftkings": 29,
-   "fanduel": 29,
-   "betonlineag": 23,
-   "lowvig": 23,
-   "novig": 29,
-   "betrivers": 29,
-   "prophetx": 19,
+   "draftkings": 13,
+   "fanduel": 13,
+   "novig": 13,
+   "betrivers": 13,
+   "prophetx": 13,
    "betmgm": 13,
-   "hardrockbet": 17,
-   "pinnacle": 13
+   "hardrockbet": 13,
+   "pinnacle": 13,
+   "betonlineag": 5,
+   "lowvig": 5
   },
   "configured_missing": []
  }
