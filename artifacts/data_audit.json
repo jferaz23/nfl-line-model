@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20T00:01:34+00:00",
+ "built": "2026-12-20T00:03:35+00:00",
  "scores": {
   "ok": true,
   "games": 3237,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 175,
+  "not_active": 179,
   "matched_share": 0.999,
   "unmatched": [
    {
@@ -433,6 +433,12 @@
     "player": "Trey Hendrickson",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "BUF",
+    "player": "Greg Rousseau",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
    },
    {
     "team": "CAR",
@@ -537,13 +543,13 @@
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 20,
+  "n_status_disagree": 21,
   "qb_flags": [],
-  "checked": "2026-12-20T00:01:42+00:00"
+  "checked": "2026-12-20T00:03:46+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261220T000124Z.json",
+  "snapshot": "odds_20261220T000327Z.json",
   "games": 29,
   "books_seen": {
    "draftkings": 29,
