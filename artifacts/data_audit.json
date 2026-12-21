@@ -1,9 +1,9 @@
 {
- "built": "2026-12-21T00:03:30+00:00",
+ "built": "2026-12-21T09:46:00+00:00",
  "scores": {
   "ok": true,
-  "games": 3247,
-  "matched": 3247,
+  "games": 3251,
+  "matched": 3251,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3247,
+  "games": 3251,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -402,77 +402,17 @@
   ]
  },
  "injuries": {
-  "ok": false,
-  "listings": 250,
-  "not_active": 90,
+  "ok": true,
+  "listings": 50,
+  "not_active": 13,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
    {
-    "team": "ARI",
-    "player": "Wydett Williams Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "ARI",
-    "player": "Teagan Quitoriano",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "ARI",
-    "player": "Jeremiyah Love",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "DAL",
-    "player": "Jake Ferguson",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "DET",
-    "player": "Ennis Rakestraw Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "DET",
-    "player": "DeAndre Carter",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "DET",
-    "player": "Thomas Harper",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
     "team": "KC",
     "player": "L'Jarius Sneed",
     "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
-    "player": "JJ Pegues",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
-    "player": "Darrell Luter Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "LV",
-    "player": "Jack Bech",
-    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
@@ -482,31 +422,25 @@
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 12,
-  "qb_flags": [
-   {
-    "team": "ARI",
-    "qb": "Josh Johnson",
-    "espn_status": "out/doubtful"
-   }
-  ],
-  "checked": "2026-12-21T00:03:38+00:00"
+  "n_status_disagree": 2,
+  "qb_flags": [],
+  "checked": "2026-12-21T09:46:12+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261221T000325Z.json",
-  "games": 21,
+  "snapshot": "odds_20261221T094556Z.json",
+  "games": 17,
   "books_seen": {
-   "draftkings": 21,
-   "fanduel": 21,
-   "novig": 21,
-   "betrivers": 10,
-   "prophetx": 19,
-   "betmgm": 21,
-   "hardrockbet": 5,
-   "pinnacle": 5,
-   "betonlineag": 9,
-   "lowvig": 9
+   "draftkings": 17,
+   "fanduel": 17,
+   "betonlineag": 13,
+   "lowvig": 13,
+   "novig": 17,
+   "betrivers": 17,
+   "betmgm": 17,
+   "hardrockbet": 17,
+   "pinnacle": 13,
+   "prophetx": 16
   },
   "configured_missing": []
  }
