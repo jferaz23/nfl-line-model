@@ -1,9 +1,9 @@
 {
- "built": "2026-12-20T20:06:36+00:00",
+ "built": "2026-12-21T00:01:02+00:00",
  "scores": {
   "ok": true,
-  "games": 3239,
-  "matched": 3239,
+  "games": 3247,
+  "matched": 3247,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,13 +12,13 @@
  },
  "lines": {
   "ok": true,
-  "games": 3239,
+  "games": 3247,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
   "favorite_disagree": [],
   "n_favorite_disagree": 0,
-  "spread_result_corr": 0.443,
+  "spread_result_corr": 0.442,
   "moneyline_entry_errors": [
    "2015_01_KC_HOU",
    "2015_15_TB_STL",
@@ -402,19 +402,12 @@
   ]
  },
  "injuries": {
-  "ok": true,
-  "listings": 650,
-  "not_active": 207,
-  "matched_share": 0.998,
-  "unmatched": [
-   {
-    "team": "PIT",
-    "full_name": "Michael Badgley",
-    "position": "PK",
-    "report_status": "ACTIVE"
-   }
-  ],
-  "n_unmatched": 1,
+  "ok": false,
+  "listings": 250,
+  "not_active": 86,
+  "matched_share": 1.0,
+  "unmatched": [],
+  "n_unmatched": 0,
   "status_disagreements": [
    {
     "team": "ARI",
@@ -435,52 +428,16 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "BAL",
-    "player": "Bilhal Kone",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "BAL",
-    "player": "Devontez Walker",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "BAL",
-    "player": "Trey Hendrickson",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "CAR",
-    "player": "Darren Waller",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "CAR",
-    "player": "Ikem Ekwonu",
+    "team": "DAL",
+    "player": "Jake Ferguson",
     "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
-    "team": "CAR",
-    "player": "Feleipe Franks",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "CAR",
-    "player": "Jaycee Horn",
-    "espn": "IR",
+    "team": "DET",
+    "player": "Ennis Rakestraw Jr.",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CIN",
-    "player": "Oren Burks",
-    "espn": "IR",
-    "league": "DOUBTFUL"
    },
    {
     "team": "DET",
@@ -495,75 +452,27 @@
     "league": "OUT"
    },
    {
-    "team": "GB",
-    "player": "Aaron Banks",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "GB",
-    "player": "Karl Brooks",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "GB",
-    "player": "Collin Oliver",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "GB",
-    "player": "Warren Brinson",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "HOU",
-    "player": "Logan Hall",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "HOU",
-    "player": "Jake Hansen",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "IND",
-    "player": "Will Mallory",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "JAX",
-    "player": "Kaevon Merriweather",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
     "team": "KC",
     "player": "L'Jarius Sneed",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
    {
-    "team": "MIA",
-    "player": "Dante Trader Jr.",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "MIA",
-    "player": "Ollie Gordon II",
+    "team": "LV",
+    "player": "JJ Pegues",
     "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
-    "team": "MIA",
-    "player": "Trey Moore",
-    "espn": "IR",
+    "team": "LV",
+    "player": "Darrell Luter Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LV",
+    "player": "Jack Bech",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
@@ -571,69 +480,33 @@
     "player": "TreVeyon Henderson",
     "espn": "IR",
     "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYG",
-    "player": "Korie Black",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYJ",
-    "player": "Anez Cooper",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "PIT",
-    "player": "Chris Boswell",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "Tommy Townsend",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "Jackson Slater",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "TEN",
-    "player": "James Williams Sr.",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "WAS",
-    "player": "Dyami Brown",
-    "espn": "IR",
-    "league": "OUT"
    }
   ],
-  "n_status_disagree": 33,
-  "qb_flags": [],
-  "checked": "2026-12-20T20:06:45+00:00"
+  "n_status_disagree": 12,
+  "qb_flags": [
+   {
+    "team": "ARI",
+    "qb": "Josh Johnson",
+    "espn_status": "out/doubtful"
+   }
+  ],
+  "checked": "2026-12-21T00:01:13+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261220T200627Z.json",
-  "games": 13,
+  "snapshot": "odds_20261221T000057Z.json",
+  "games": 21,
   "books_seen": {
-   "draftkings": 13,
-   "fanduel": 13,
-   "novig": 13,
-   "betrivers": 13,
-   "prophetx": 13,
-   "betmgm": 13,
-   "hardrockbet": 13,
-   "pinnacle": 12,
-   "betonlineag": 5,
-   "lowvig": 5
+   "draftkings": 21,
+   "fanduel": 21,
+   "novig": 21,
+   "betrivers": 9,
+   "prophetx": 19,
+   "betmgm": 21,
+   "hardrockbet": 5,
+   "pinnacle": 5,
+   "betonlineag": 9,
+   "lowvig": 9
   },
   "configured_missing": []
  }

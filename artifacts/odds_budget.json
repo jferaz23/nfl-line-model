@@ -1,13 +1,13 @@
 {
- "remaining": 326,
+ "remaining": 323,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2026-12-20T15:06:27-05:00",
- "last_api_run": "2026-12-20T20:05:19+00:00",
- "last_model_run": "2026-12-20T23:35:32+00:00",
+ "remaining_at": "2026-12-20T19:00:57-05:00",
+ "last_api_run": "2026-12-21T00:00:15+00:00",
+ "last_model_run": "2026-12-21T00:00:15+00:00",
  "last_decision": {
-  "at": "2026-12-20T23:35:32+00:00",
-  "mode": "espn",
-  "reason": "model refresh (every 3 h, free)"
+  "at": "2026-12-21T00:00:15+00:00",
+  "mode": "api",
+  "reason": "mandatory: inactives, Sun 08:20 PM ET kickoff"
  },
  "done": [
   "injury-2026-09-30",
@@ -64,7 +64,8 @@
   "pregame-20261219T2200",
   "pregame-20261220T0120",
   "pregame-20261220T2105",
-  "pregame-20261220T2125"
+  "pregame-20261220T2125",
+  "pregame-20261221T0120"
  ],
  "reset_at": "2026-12-03T16:41:21-05:00"
 }
