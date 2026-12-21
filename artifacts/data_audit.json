@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T09:46:00+00:00",
+ "built": "2026-12-21T19:32:48+00:00",
  "scores": {
   "ok": true,
   "games": 3251,
@@ -424,24 +424,25 @@
   ],
   "n_status_disagree": 2,
   "qb_flags": [],
-  "checked": "2026-12-21T09:46:12+00:00"
+  "checked": "2026-12-21T19:32:58+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261221T094556Z.json",
+  "snapshot": "odds_20261221T193243Z.json",
   "games": 17,
   "books_seen": {
    "draftkings": 17,
    "fanduel": 17,
-   "betonlineag": 13,
-   "lowvig": 13,
-   "novig": 17,
+   "betonlineag": 17,
+   "lowvig": 17,
    "betrivers": 17,
    "betmgm": 17,
    "hardrockbet": 17,
-   "pinnacle": 13,
+   "pinnacle": 15,
    "prophetx": 16
   },
-  "configured_missing": []
+  "configured_missing": [
+   "novig"
+  ]
  }
 }
