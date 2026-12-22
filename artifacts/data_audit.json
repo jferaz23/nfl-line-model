@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T08:37:28+00:00",
+ "built": "2026-12-22T16:13:39+00:00",
  "scores": {
   "ok": true,
   "games": 3252,
@@ -404,32 +404,38 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 217,
-  "matched_share": 0.999,
+  "not_active": 210,
+  "matched_share": 0.998,
   "unmatched": [
    {
     "team": "PIT",
     "full_name": "Michael Badgley",
     "position": "PK",
     "report_status": "ACTIVE"
+   },
+   {
+    "team": "WAS",
+    "full_name": "Riley Patterson",
+    "position": "PK",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 1,
+  "n_unmatched": 2,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-22T08:37:36+00:00"
+  "checked": "2026-12-22T16:13:49+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261222T083719Z.json",
+  "snapshot": "odds_20261222T161333Z.json",
   "games": 16,
   "books_seen": {
    "draftkings": 16,
    "fanduel": 16,
    "betmgm": 16,
-   "lowvig": 14,
-   "betonlineag": 14,
+   "lowvig": 16,
+   "betonlineag": 16,
    "novig": 16,
    "betrivers": 16,
    "prophetx": 16,
