@@ -1,9 +1,9 @@
 {
- "built": "2026-12-22T01:53:54+00:00",
+ "built": "2026-12-22T08:37:28+00:00",
  "scores": {
   "ok": true,
-  "games": 3251,
-  "matched": 3251,
+  "games": 3252,
+  "matched": 3252,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3251,
+  "games": 3252,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,62 +403,38 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 50,
-  "not_active": 15,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
-  "status_disagreements": [
+  "listings": 800,
+  "not_active": 217,
+  "matched_share": 0.999,
+  "unmatched": [
    {
-    "team": "KC",
-    "player": "Bryson Eason",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "KC",
-    "player": "Omarr Norman-Lott",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "KC",
-    "player": "Jaylon Moore",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NE",
-    "player": "Caleb Lomu",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "NE",
-    "player": "TreVeyon Henderson",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
+    "team": "PIT",
+    "full_name": "Michael Badgley",
+    "position": "PK",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_status_disagree": 5,
+  "n_unmatched": 1,
+  "status_disagreements": [],
+  "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-22T01:54:04+00:00"
+  "checked": "2026-12-22T08:37:36+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261222T015350Z.json",
-  "games": 15,
+  "snapshot": "odds_20261222T083719Z.json",
+  "games": 16,
   "books_seen": {
-   "draftkings": 15,
-   "fanduel": 15,
-   "novig": 15,
-   "betrivers": 15,
-   "betmgm": 15,
-   "hardrockbet": 15,
-   "pinnacle": 15,
-   "prophetx": 15,
+   "draftkings": 16,
+   "fanduel": 16,
+   "betmgm": 16,
    "lowvig": 14,
-   "betonlineag": 14
+   "betonlineag": 14,
+   "novig": 16,
+   "betrivers": 16,
+   "prophetx": 16,
+   "hardrockbet": 16,
+   "pinnacle": 14
   },
   "configured_missing": []
  }
