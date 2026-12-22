@@ -1,5 +1,5 @@
 {
- "built": "2026-12-21T19:32:48+00:00",
+ "built": "2026-12-22T01:53:54+00:00",
  "scores": {
   "ok": true,
   "games": 3251,
@@ -404,16 +404,34 @@
  "injuries": {
   "ok": true,
   "listings": 50,
-  "not_active": 13,
+  "not_active": 15,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
    {
     "team": "KC",
-    "player": "L'Jarius Sneed",
-    "espn": "IR",
+    "player": "Bryson Eason",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
+   },
+   {
+    "team": "KC",
+    "player": "Omarr Norman-Lott",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "KC",
+    "player": "Jaylon Moore",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NE",
+    "player": "Caleb Lomu",
+    "espn": "IR",
+    "league": "OUT"
    },
    {
     "team": "NE",
@@ -422,27 +440,26 @@
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 2,
+  "n_status_disagree": 5,
   "qb_flags": [],
-  "checked": "2026-12-21T19:32:58+00:00"
+  "checked": "2026-12-22T01:54:04+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261221T193243Z.json",
-  "games": 17,
+  "snapshot": "odds_20261222T015350Z.json",
+  "games": 15,
   "books_seen": {
-   "draftkings": 17,
-   "fanduel": 17,
-   "betonlineag": 17,
-   "lowvig": 17,
-   "betrivers": 17,
-   "betmgm": 17,
-   "hardrockbet": 17,
+   "draftkings": 15,
+   "fanduel": 15,
+   "novig": 15,
+   "betrivers": 15,
+   "betmgm": 15,
+   "hardrockbet": 15,
    "pinnacle": 15,
-   "prophetx": 16
+   "prophetx": 15,
+   "lowvig": 14,
+   "betonlineag": 14
   },
-  "configured_missing": [
-   "novig"
-  ]
+  "configured_missing": []
  }
 }
