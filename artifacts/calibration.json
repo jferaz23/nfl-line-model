@@ -1,22 +1,22 @@
 {
-  "model_weight_spread": 0.19986785635031384,
-  "model_weight_total": 0.07844617214159336,
+  "model_weight_spread": 0.20083299965544615,
+  "model_weight_total": 0.07433777116367717,
   "gbm_weight_margin": 0.0,
   "gbm_weight_total": 0.2,
-  "margin_sd": 12.659280278575588,
-  "total_sd": 13.235903261615428,
+  "margin_sd": 12.651700729987796,
+  "total_sd": 13.218314789501093,
   "seasons": "2015-2026",
-  "n_games": 3236,
-  "created": "2026-12-16T04:07:25+00:00",
+  "n_games": 3252,
+  "created": "2026-12-22T16:30:27+00:00",
   "raw_weights": {
-    "spread": 0.2949495380644182,
-    "total": 0.17025871636958068
+    "spread": 0.2956824040066642,
+    "total": 0.16583186712175163
   },
   "sd_total_alpha": 0.0,
-  "sd_total_beta": 0.2456929158647677,
+  "sd_total_beta": 0.23556448692926987,
   "sd_ref_total": 44.0,
-  "dyn_half_life_games": 0.0,
-  "dyn_scale": 40.0,
+  "dyn_half_life_games": 4.0,
+  "dyn_scale": 160.0,
   "drop_groups_margin": [],
   "drop_groups_total": [
     "time_of_day",
