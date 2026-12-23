@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T01:47:57+00:00",
+ "built": "2026-12-23T08:30:10+00:00",
  "scores": {
   "ok": true,
   "games": 3252,
@@ -404,25 +404,18 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 227,
-  "matched_share": 0.999,
-  "unmatched": [
-   {
-    "team": "DET",
-    "full_name": "Seth McLaughlin",
-    "position": "C",
-    "report_status": "ACTIVE"
-   }
-  ],
-  "n_unmatched": 1,
+  "not_active": 223,
+  "matched_share": 1.0,
+  "unmatched": [],
+  "n_unmatched": 0,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-23T01:48:07+00:00"
+  "checked": "2026-12-23T08:30:22+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261223T014747Z.json",
+  "snapshot": "odds_20261223T083003Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
