@@ -1,5 +1,5 @@
 {
- "built": "2026-12-22T21:32:06+00:00",
+ "built": "2026-12-23T01:47:57+00:00",
  "scores": {
   "ok": true,
   "games": 3252,
@@ -404,13 +404,13 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 215,
+  "not_active": 227,
   "matched_share": 0.999,
   "unmatched": [
    {
-    "team": "PIT",
-    "full_name": "Michael Badgley",
-    "position": "PK",
+    "team": "DET",
+    "full_name": "Seth McLaughlin",
+    "position": "C",
     "report_status": "ACTIVE"
    }
   ],
@@ -418,11 +418,11 @@
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-22T21:32:15+00:00"
+  "checked": "2026-12-23T01:48:07+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261222T213157Z.json",
+  "snapshot": "odds_20261223T014747Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
@@ -430,9 +430,9 @@
    "betmgm": 16,
    "lowvig": 32,
    "betonlineag": 32,
-   "novig": 21,
+   "novig": 32,
    "betrivers": 32,
-   "prophetx": 16,
+   "prophetx": 32,
    "hardrockbet": 16,
    "pinnacle": 16
   },
