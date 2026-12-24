@@ -1,5 +1,5 @@
 {
- "built": "2026-12-23T21:15:05+00:00",
+ "built": "2026-12-24T01:34:30+00:00",
  "scores": {
   "ok": true,
   "games": 3252,
@@ -404,18 +404,31 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 229,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
+  "not_active": 255,
+  "matched_share": 0.998,
+  "unmatched": [
+   {
+    "team": "ARI",
+    "full_name": "Lake McRee",
+    "position": "TE",
+    "report_status": "ACTIVE"
+   },
+   {
+    "team": "PIT",
+    "full_name": "Dean Lowry",
+    "position": "DE",
+    "report_status": "ACTIVE"
+   }
+  ],
+  "n_unmatched": 2,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-23T21:15:14+00:00"
+  "checked": "2026-12-24T01:34:39+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261223T211455Z.json",
+  "snapshot": "odds_20261224T013420Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
