@@ -1,5 +1,5 @@
 {
- "built": "2026-12-24T20:50:17+00:00",
+ "built": "2026-12-25T01:09:17+00:00",
  "scores": {
   "ok": true,
   "games": 3252,
@@ -404,11 +404,30 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 249,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
+  "not_active": 229,
+  "matched_share": 0.999,
+  "unmatched": [
+   {
+    "team": "NYJ",
+    "full_name": "Caullin Lacy",
+    "position": "WR",
+    "report_status": "ACTIVE"
+   }
+  ],
+  "n_unmatched": 1,
   "status_disagreements": [
+   {
+    "team": "HOU",
+    "player": "Tank Dell",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "PHI",
+    "player": "Jonathan Jones",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
    {
     "team": "PHI",
     "player": "Byron Young",
@@ -428,13 +447,13 @@
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 3,
+  "n_status_disagree": 5,
   "qb_flags": [],
-  "checked": "2026-12-24T20:50:26+00:00"
+  "checked": "2026-12-25T01:09:30+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261224T205007Z.json",
+  "snapshot": "odds_20261225T010910Z.json",
   "games": 32,
   "books_seen": {
    "draftkings": 32,
