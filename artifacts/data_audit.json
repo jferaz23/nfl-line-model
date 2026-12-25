@@ -1,9 +1,9 @@
 {
- "built": "2026-12-25T01:09:17+00:00",
+ "built": "2026-12-25T07:41:50+00:00",
  "scores": {
   "ok": true,
-  "games": 3252,
-  "matched": 3252,
+  "games": 3253,
+  "matched": 3253,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3252,
+  "games": 3253,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,69 +403,98 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 800,
-  "not_active": 229,
-  "matched_share": 0.999,
-  "unmatched": [
-   {
-    "team": "NYJ",
-    "full_name": "Caullin Lacy",
-    "position": "WR",
-    "report_status": "ACTIVE"
-   }
-  ],
-  "n_unmatched": 1,
+  "listings": 750,
+  "not_active": 211,
+  "matched_share": 1.0,
+  "unmatched": [],
+  "n_unmatched": 0,
   "status_disagreements": [
    {
-    "team": "HOU",
-    "player": "Tank Dell",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "PHI",
-    "player": "Jonathan Jones",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "PHI",
-    "player": "Byron Young",
+    "team": "BUF",
+    "player": "Zane Durant",
     "espn": "IR",
     "league": "OUT"
    },
    {
-    "team": "PHI",
-    "player": "Joe Milton III",
+    "team": "BUF",
+    "player": "Greg Gaines",
     "espn": "IR",
     "league": "OUT"
    },
    {
-    "team": "PHI",
-    "player": "Saquon Barkley",
+    "team": "CHI",
+    "player": "Zavier Scott",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CHI",
+    "player": "Elijah Hicks",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "CHI",
+    "player": "Coby Bryant",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CIN",
+    "player": "Oren Burks",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "GB",
+    "player": "Collin Oliver",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "IND",
+    "player": "Akeem Davis-Gaither",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LA",
+    "player": "Davante Adams",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "MIN",
+    "player": "Josh Oliver",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "SEA",
+    "player": "Julian Neal",
     "espn": "IR",
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 5,
+  "n_status_disagree": 11,
   "qb_flags": [],
-  "checked": "2026-12-25T01:09:30+00:00"
+  "checked": "2026-12-25T07:41:59+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261225T010910Z.json",
-  "games": 32,
+  "snapshot": "odds_20261225T074142Z.json",
+  "games": 31,
   "books_seen": {
-   "draftkings": 32,
-   "fanduel": 32,
-   "betmgm": 16,
-   "lowvig": 32,
-   "betonlineag": 32,
-   "novig": 32,
-   "betrivers": 32,
-   "prophetx": 32,
-   "hardrockbet": 16,
-   "pinnacle": 16
+   "draftkings": 31,
+   "fanduel": 29,
+   "betmgm": 15,
+   "betonlineag": 29,
+   "lowvig": 29,
+   "novig": 31,
+   "betrivers": 29,
+   "prophetx": 31,
+   "hardrockbet": 15,
+   "pinnacle": 15
   },
   "configured_missing": []
  }
