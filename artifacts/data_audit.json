@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T15:14:29+00:00",
+ "built": "2026-12-25T20:38:30+00:00",
  "scores": {
   "ok": true,
   "games": 3253,
@@ -404,10 +404,17 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 211,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
+  "not_active": 213,
+  "matched_share": 0.999,
+  "unmatched": [
+   {
+    "team": "BUF",
+    "full_name": "Mike Danna",
+    "position": "DE",
+    "report_status": "OUT"
+   }
+  ],
+  "n_unmatched": 1,
   "status_disagreements": [
    {
     "team": "BUF",
@@ -478,23 +485,23 @@
   ],
   "n_status_disagree": 11,
   "qb_flags": [],
-  "checked": "2026-12-25T15:14:41+00:00"
+  "checked": "2026-12-25T20:38:45+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261225T151422Z.json",
-  "games": 31,
+  "snapshot": "odds_20261225T203823Z.json",
+  "games": 29,
   "books_seen": {
-   "draftkings": 31,
+   "draftkings": 29,
    "fanduel": 29,
    "betmgm": 15,
-   "betonlineag": 29,
-   "lowvig": 29,
-   "novig": 31,
-   "betrivers": 31,
-   "prophetx": 31,
+   "novig": 29,
+   "betrivers": 29,
+   "prophetx": 29,
    "hardrockbet": 15,
-   "pinnacle": 15
+   "pinnacle": 15,
+   "betonlineag": 27,
+   "lowvig": 27
   },
   "configured_missing": []
  }
