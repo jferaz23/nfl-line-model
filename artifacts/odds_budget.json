@@ -1,13 +1,13 @@
 {
- "remaining": 266,
+ "remaining": 263,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2026-12-25T15:38:23-05:00",
- "last_api_run": "2026-12-25T20:37:27+00:00",
- "last_model_run": "2026-12-25T20:37:27+00:00",
+ "remaining_at": "2026-12-25T19:38:24-05:00",
+ "last_api_run": "2026-12-26T00:37:24+00:00",
+ "last_model_run": "2026-12-26T00:37:24+00:00",
  "last_decision": {
-  "at": "2026-12-25T20:37:27+00:00",
+  "at": "2026-12-26T00:37:24+00:00",
   "mode": "api",
-  "reason": "mandatory: inactives, Fri 04:30 PM ET kickoff"
+  "reason": "mandatory: inactives, Fri 08:15 PM ET kickoff"
  },
  "done": [
   "injury-2026-09-30",
@@ -66,7 +66,8 @@
   "pregame-20261220T2105",
   "pregame-20261220T2125",
   "pregame-20261221T0120",
-  "pregame-20261225T2130"
+  "pregame-20261225T2130",
+  "pregame-20261226T0115"
  ],
  "reset_at": "2026-12-03T16:41:21-05:00"
 }
