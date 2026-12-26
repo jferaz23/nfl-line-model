@@ -1,9 +1,9 @@
 {
- "built": "2026-12-26T00:38:31+00:00",
+ "built": "2026-12-26T06:44:17+00:00",
  "scores": {
   "ok": true,
-  "games": 3254,
-  "matched": 3254,
+  "games": 3256,
+  "matched": 3256,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3254,
+  "games": 3256,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,40 +403,15 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 700,
-  "not_active": 182,
-  "matched_share": 0.999,
-  "unmatched": [
-   {
-    "team": "BUF",
-    "full_name": "Mike Danna",
-    "position": "DE",
-    "report_status": "OUT"
-   }
-  ],
-  "n_unmatched": 1,
+  "listings": 600,
+  "not_active": 145,
+  "matched_share": 1.0,
+  "unmatched": [],
+  "n_unmatched": 0,
   "status_disagreements": [
-   {
-    "team": "BUF",
-    "player": "Zane Durant",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "BUF",
-    "player": "Greg Gaines",
-    "espn": "IR",
-    "league": "OUT"
-   },
    {
     "team": "CIN",
     "player": "Kyle Dugger",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "LA",
-    "player": "Davante Adams",
     "espn": "IR",
     "league": "OUT"
    },
@@ -445,39 +420,27 @@
     "player": "Josh Oliver",
     "espn": "IR",
     "league": "OUT"
-   },
-   {
-    "team": "SEA",
-    "player": "Irvin Charles",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "SEA",
-    "player": "Julian Neal",
-    "espn": "IR",
-    "league": "OUT"
    }
   ],
-  "n_status_disagree": 7,
+  "n_status_disagree": 2,
   "qb_flags": [],
-  "checked": "2026-12-26T00:38:43+00:00"
+  "checked": "2026-12-26T06:44:30+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261226T003824Z.json",
-  "games": 26,
+  "snapshot": "odds_20261226T064411Z.json",
+  "games": 28,
   "books_seen": {
-   "draftkings": 26,
-   "fanduel": 26,
-   "betmgm": 14,
-   "novig": 26,
-   "betrivers": 26,
-   "prophetx": 26,
-   "hardrockbet": 14,
-   "pinnacle": 14,
-   "betonlineag": 24,
-   "lowvig": 24
+   "draftkings": 28,
+   "fanduel": 28,
+   "betonlineag": 21,
+   "lowvig": 21,
+   "novig": 28,
+   "betrivers": 24,
+   "prophetx": 28,
+   "betmgm": 12,
+   "pinnacle": 12,
+   "hardrockbet": 12
   },
   "configured_missing": []
  }

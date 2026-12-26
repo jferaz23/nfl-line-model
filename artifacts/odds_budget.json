@@ -1,13 +1,13 @@
 {
- "remaining": 263,
+ "remaining": 260,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2026-12-25T19:38:24-05:00",
- "last_api_run": "2026-12-26T00:37:24+00:00",
- "last_model_run": "2026-12-26T00:37:24+00:00",
+ "remaining_at": "2026-12-26T01:44:11-05:00",
+ "last_api_run": "2026-12-26T06:43:13+00:00",
+ "last_model_run": "2026-12-26T06:43:13+00:00",
  "last_decision": {
-  "at": "2026-12-26T00:37:24+00:00",
+  "at": "2026-12-26T06:43:13+00:00",
   "mode": "api",
-  "reason": "mandatory: inactives, Fri 08:15 PM ET kickoff"
+  "reason": "paced: every 2.9 h to last the month (263 credits left)"
  },
  "done": [
   "injury-2026-09-30",
