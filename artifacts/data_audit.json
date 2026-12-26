@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T23:41:18+00:00",
+ "built": "2026-12-26T23:43:58+00:00",
  "scores": {
   "ok": true,
   "games": 3256,
@@ -532,11 +532,11 @@
   ],
   "n_status_disagree": 20,
   "qb_flags": [],
-  "checked": "2026-12-26T23:41:37+00:00"
+  "checked": "2026-12-26T23:44:09+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261226T234112Z.json",
+  "snapshot": "odds_20261226T234350Z.json",
   "games": 26,
   "books_seen": {
    "draftkings": 26,

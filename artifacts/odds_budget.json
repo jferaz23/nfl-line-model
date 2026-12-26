@@ -1,11 +1,11 @@
 {
- "remaining": 248,
+ "remaining": 245,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2026-12-26T18:41:12-05:00",
- "last_api_run": "2026-12-26T23:40:15+00:00",
- "last_model_run": "2026-12-26T23:40:15+00:00",
+ "remaining_at": "2026-12-26T18:43:50-05:00",
+ "last_api_run": "2026-12-26T23:42:38+00:00",
+ "last_model_run": "2026-12-26T23:42:38+00:00",
  "last_decision": {
-  "at": "2026-12-26T23:40:15+00:00",
+  "at": "2026-12-26T23:42:38+00:00",
   "mode": "api",
   "reason": "mandatory: inactives, Sat 08:00 PM ET kickoff"
  },
