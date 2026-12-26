@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T20:11:02+00:00",
+ "built": "2026-12-26T23:41:18+00:00",
  "scores": {
   "ok": true,
   "games": 3256,
@@ -404,17 +404,11 @@
  "injuries": {
   "ok": true,
   "listings": 600,
-  "not_active": 145,
+  "not_active": 147,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
-   {
-    "team": "ARI",
-    "player": "Andrew Wingard",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
    {
     "team": "BAL",
     "player": "Nate Wiggins",
@@ -422,9 +416,27 @@
     "league": "DOUBTFUL"
    },
    {
+    "team": "BAL",
+    "player": "Mike Green",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
     "team": "CAR",
     "player": "Jaycee Horn",
     "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CIN",
+    "player": "Colbie Young",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CIN",
+    "player": "Chase Brown",
+    "espn": "OUT",
     "league": "QUESTIONABLE"
    },
    {
@@ -446,14 +458,14 @@
     "league": "OUT"
    },
    {
-    "team": "MIA",
-    "player": "Trey Moore",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
-   {
     "team": "MIN",
     "player": "Josh Oliver",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "NE",
+    "player": "Reggie Gilliam",
     "espn": "IR",
     "league": "OUT"
    },
@@ -462,6 +474,18 @@
     "player": "TreVeyon Henderson",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "NO",
+    "player": "Martin Emerson Jr.",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "NYJ",
+    "player": "Dylan Parham",
+    "espn": "DOUBTFUL",
+    "league": "QUESTIONABLE"
    },
    {
     "team": "NYJ",
@@ -474,6 +498,12 @@
     "player": "Pat Freiermuth",
     "espn": "OUT",
     "league": "QUESTIONABLE"
+   },
+   {
+    "team": "PIT",
+    "player": "Sean Murphy-Bunting",
+    "espn": "IR",
+    "league": "OUT"
    },
    {
     "team": "PIT",
@@ -500,25 +530,25 @@
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 15,
+  "n_status_disagree": 20,
   "qb_flags": [],
-  "checked": "2026-12-26T20:11:12+00:00"
+  "checked": "2026-12-26T23:41:37+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261226T201058Z.json",
-  "games": 28,
+  "snapshot": "odds_20261226T234112Z.json",
+  "games": 26,
   "books_seen": {
-   "draftkings": 28,
-   "fanduel": 28,
-   "betonlineag": 19,
-   "lowvig": 19,
-   "novig": 28,
-   "betrivers": 28,
-   "prophetx": 28,
+   "draftkings": 26,
+   "fanduel": 26,
+   "novig": 26,
+   "betrivers": 26,
+   "prophetx": 26,
    "betmgm": 12,
    "pinnacle": 12,
-   "hardrockbet": 12
+   "hardrockbet": 12,
+   "betonlineag": 16,
+   "lowvig": 16
   },
   "configured_missing": []
  }
