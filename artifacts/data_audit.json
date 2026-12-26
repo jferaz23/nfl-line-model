@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T13:47:46+00:00",
+ "built": "2026-12-26T18:41:52+00:00",
  "scores": {
   "ok": true,
   "games": 3256,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 600,
-  "not_active": 145,
+  "not_active": 144,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
@@ -471,6 +471,12 @@
    },
    {
     "team": "PIT",
+    "player": "Pat Freiermuth",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "PIT",
     "player": "Mason McCormick",
     "espn": "IR",
     "league": "OUT"
@@ -494,13 +500,13 @@
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 14,
+  "n_status_disagree": 15,
   "qb_flags": [],
-  "checked": "2026-12-26T13:47:59+00:00"
+  "checked": "2026-12-26T18:42:03+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261226T134741Z.json",
+  "snapshot": "odds_20261226T184146Z.json",
   "games": 28,
   "books_seen": {
    "draftkings": 28,
