@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T06:44:17+00:00",
+ "built": "2026-12-26T13:47:46+00:00",
  "scores": {
   "ok": true,
   "games": 3256,
@@ -410,25 +410,97 @@
   "n_unmatched": 0,
   "status_disagreements": [
    {
+    "team": "ARI",
+    "player": "Andrew Wingard",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CAR",
+    "player": "Ikem Ekwonu",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CAR",
+    "player": "Jaycee Horn",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "CIN",
     "player": "Kyle Dugger",
     "espn": "IR",
     "league": "OUT"
    },
    {
+    "team": "DAL",
+    "player": "Tyler Goodson",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "JAX",
+    "player": "Zach Durfee",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "MIA",
+    "player": "Trey Moore",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "MIN",
     "player": "Josh Oliver",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "NE",
+    "player": "TreVeyon Henderson",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "NYJ",
+    "player": "Anez Cooper",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "PIT",
+    "player": "Mason McCormick",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "SF",
+    "player": "Isaac Guerendo",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TEN",
+    "player": "Tommy Townsend",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "TEN",
+    "player": "James Williams Sr.",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 2,
+  "n_status_disagree": 14,
   "qb_flags": [],
-  "checked": "2026-12-26T06:44:30+00:00"
+  "checked": "2026-12-26T13:47:59+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261226T064411Z.json",
+  "snapshot": "odds_20261226T134741Z.json",
   "games": 28,
   "books_seen": {
    "draftkings": 28,
@@ -436,7 +508,7 @@
    "betonlineag": 21,
    "lowvig": 21,
    "novig": 28,
-   "betrivers": 24,
+   "betrivers": 28,
    "prophetx": 28,
    "betmgm": 12,
    "pinnacle": 12,
