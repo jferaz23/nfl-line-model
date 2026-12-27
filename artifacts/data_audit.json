@@ -1,5 +1,5 @@
 {
- "built": "2026-12-27T15:35:58+00:00",
+ "built": "2026-12-27T19:46:09+00:00",
  "scores": {
   "ok": true,
   "games": 3258,
@@ -404,11 +404,35 @@
  "injuries": {
   "ok": true,
   "listings": 500,
-  "not_active": 122,
+  "not_active": 167,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
+   {
+    "team": "ARI",
+    "player": "Wydett Williams Jr.",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "ATL",
+    "player": "C.J. Henderson",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "BAL",
+    "player": "Keyon Martin",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "BAL",
+    "player": "Nate Wiggins",
+    "espn": "OUT",
+    "league": "DOUBTFUL"
+   },
    {
     "team": "BAL",
     "player": "Mike Green",
@@ -416,8 +440,14 @@
     "league": "OUT"
    },
    {
-    "team": "BAL",
-    "player": "Nate Wiggins",
+    "team": "CAR",
+    "player": "Ikem Ekwonu",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CAR",
+    "player": "Darren Waller",
     "espn": "OUT",
     "league": "DOUBTFUL"
    },
@@ -446,6 +476,24 @@
     "league": "OUT"
    },
    {
+    "team": "LV",
+    "player": "Maxx Crosby",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LAC",
+    "player": "R.J. Mickens",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "MIA",
+    "player": "Julius Brents",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "NE",
     "player": "Reggie Gilliam",
     "espn": "IR",
@@ -462,6 +510,12 @@
     "player": "Martin Emerson Jr.",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "NYJ",
+    "player": "Dylan Parham",
+    "espn": "OUT",
+    "league": "DOUBTFUL"
    },
    {
     "team": "NYJ",
@@ -500,25 +554,25 @@
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 15,
+  "n_status_disagree": 24,
   "qb_flags": [],
-  "checked": "2026-12-27T15:36:06+00:00"
+  "checked": "2026-12-27T19:46:21+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261227T153550Z.json",
-  "games": 26,
+  "snapshot": "odds_20261227T194603Z.json",
+  "games": 10,
   "books_seen": {
-   "draftkings": 26,
-   "fanduel": 26,
-   "betonlineag": 15,
-   "lowvig": 15,
-   "novig": 26,
-   "betrivers": 26,
-   "prophetx": 26,
+   "draftkings": 10,
+   "fanduel": 10,
+   "betrivers": 10,
+   "novig": 10,
+   "prophetx": 10,
    "betmgm": 10,
    "hardrockbet": 10,
-   "pinnacle": 10
+   "pinnacle": 10,
+   "lowvig": 4,
+   "betonlineag": 4
   },
   "configured_missing": []
  }
