@@ -1,9 +1,9 @@
 {
- "built": "2026-12-27T20:07:57+00:00",
+ "built": "2026-12-27T23:57:55+00:00",
  "scores": {
   "ok": true,
-  "games": 3258,
-  "matched": 3258,
+  "games": 3264,
+  "matched": 3264,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3258,
+  "games": 3264,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,60 +403,12 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 500,
-  "not_active": 171,
+  "listings": 200,
+  "not_active": 68,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
-   {
-    "team": "ARI",
-    "player": "Wydett Williams Jr.",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "ATL",
-    "player": "C.J. Henderson",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "BAL",
-    "player": "Keyon Martin",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "BAL",
-    "player": "Nate Wiggins",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "BAL",
-    "player": "Mike Green",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "CAR",
-    "player": "Ikem Ekwonu",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CAR",
-    "player": "Darren Waller",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "CAR",
-    "player": "Jaycee Horn",
-    "espn": "IR",
-    "league": "QUESTIONABLE"
-   },
    {
     "team": "DAL",
     "player": "Camden Brown",
@@ -482,60 +434,6 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "LAC",
-    "player": "R.J. Mickens",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "MIA",
-    "player": "Julius Brents",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NE",
-    "player": "Reggie Gilliam",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "NE",
-    "player": "TreVeyon Henderson",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "NO",
-    "player": "Martin Emerson Jr.",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "NYJ",
-    "player": "Dylan Parham",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "NYJ",
-    "player": "Anez Cooper",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "PIT",
-    "player": "Sean Murphy-Bunting",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
-    "team": "PIT",
-    "player": "Mason McCormick",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
     "team": "SF",
     "player": "Isaac Guerendo",
     "espn": "OUT",
@@ -554,25 +452,25 @@
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 24,
+  "n_status_disagree": 7,
   "qb_flags": [],
-  "checked": "2026-12-27T20:08:09+00:00"
+  "checked": "2026-12-27T23:58:03+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261227T200751Z.json",
-  "games": 10,
+  "snapshot": "odds_20261227T235750Z.json",
+  "games": 20,
   "books_seen": {
-   "draftkings": 10,
-   "fanduel": 10,
-   "betrivers": 10,
-   "novig": 10,
-   "prophetx": 10,
-   "betmgm": 10,
-   "hardrockbet": 10,
-   "pinnacle": 9,
-   "lowvig": 4,
-   "betonlineag": 4
+   "draftkings": 20,
+   "fanduel": 20,
+   "betrivers": 20,
+   "novig": 20,
+   "prophetx": 20,
+   "betmgm": 20,
+   "pinnacle": 4,
+   "hardrockbet": 14,
+   "betonlineag": 2,
+   "lowvig": 2
   },
   "configured_missing": []
  }
