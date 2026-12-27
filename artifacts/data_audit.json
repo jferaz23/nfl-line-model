@@ -1,9 +1,9 @@
 {
- "built": "2026-12-26T23:43:58+00:00",
+ "built": "2026-12-27T08:27:46+00:00",
  "scores": {
   "ok": true,
-  "games": 3256,
-  "matched": 3256,
+  "games": 3258,
+  "matched": 3258,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3256,
+  "games": 3258,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,23 +403,23 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 600,
-  "not_active": 147,
+  "listings": 500,
+  "not_active": 121,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
    {
     "team": "BAL",
-    "player": "Nate Wiggins",
-    "espn": "OUT",
-    "league": "DOUBTFUL"
-   },
-   {
-    "team": "BAL",
     "player": "Mike Green",
     "espn": "IR",
     "league": "OUT"
+   },
+   {
+    "team": "BAL",
+    "player": "Nate Wiggins",
+    "espn": "OUT",
+    "league": "DOUBTFUL"
    },
    {
     "team": "CAR",
@@ -428,38 +428,20 @@
     "league": "QUESTIONABLE"
    },
    {
-    "team": "CIN",
-    "player": "Colbie Young",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CIN",
-    "player": "Chase Brown",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "CIN",
-    "player": "Kyle Dugger",
-    "espn": "IR",
-    "league": "OUT"
-   },
-   {
     "team": "DAL",
     "player": "Camden Brown",
     "espn": "IR",
     "league": "OUT"
    },
    {
-    "team": "JAX",
-    "player": "Zach Durfee",
+    "team": "DET",
+    "player": "Thomas Harper",
     "espn": "IR",
     "league": "OUT"
    },
    {
-    "team": "MIN",
-    "player": "Josh Oliver",
+    "team": "JAX",
+    "player": "Zach Durfee",
     "espn": "IR",
     "league": "OUT"
    },
@@ -483,21 +465,9 @@
    },
    {
     "team": "NYJ",
-    "player": "Dylan Parham",
-    "espn": "DOUBTFUL",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "NYJ",
     "player": "Anez Cooper",
     "espn": "IR",
     "league": "OUT"
-   },
-   {
-    "team": "PIT",
-    "player": "Pat Freiermuth",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
    },
    {
     "team": "PIT",
@@ -519,36 +489,36 @@
    },
    {
     "team": "TEN",
-    "player": "Tommy Townsend",
+    "player": "James Williams Sr.",
     "espn": "IR",
     "league": "QUESTIONABLE"
    },
    {
     "team": "TEN",
-    "player": "James Williams Sr.",
+    "player": "Tommy Townsend",
     "espn": "IR",
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 20,
+  "n_status_disagree": 15,
   "qb_flags": [],
-  "checked": "2026-12-26T23:44:09+00:00"
+  "checked": "2026-12-27T08:27:59+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261226T234350Z.json",
+  "snapshot": "odds_20261227T082738Z.json",
   "games": 26,
   "books_seen": {
    "draftkings": 26,
    "fanduel": 26,
+   "betonlineag": 15,
+   "lowvig": 15,
    "novig": 26,
    "betrivers": 26,
    "prophetx": 26,
-   "betmgm": 12,
-   "pinnacle": 12,
-   "hardrockbet": 12,
-   "betonlineag": 16,
-   "lowvig": 16
+   "betmgm": 10,
+   "hardrockbet": 10,
+   "pinnacle": 9
   },
   "configured_missing": []
  }
