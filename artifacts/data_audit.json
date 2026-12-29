@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T15:59:35+00:00",
+ "built": "2026-12-29T22:08:52+00:00",
  "scores": {
   "ok": true,
   "games": 3268,
@@ -404,15 +404,9 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 211,
-  "matched_share": 0.998,
+  "not_active": 214,
+  "matched_share": 0.999,
   "unmatched": [
-   {
-    "team": "BUF",
-    "full_name": "Zach Davidson",
-    "position": "TE",
-    "report_status": "ACTIVE"
-   },
    {
     "team": "BUF",
     "full_name": "Mike Danna",
@@ -420,15 +414,15 @@
     "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 2,
+  "n_unmatched": 1,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-29T15:59:45+00:00"
+  "checked": "2026-12-29T22:09:01+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261229T155927Z.json",
+  "snapshot": "odds_20261229T220844Z.json",
   "games": 16,
   "books_seen": {
    "draftkings": 16,
@@ -440,7 +434,7 @@
    "prophetx": 16,
    "betmgm": 16,
    "hardrockbet": 16,
-   "pinnacle": 14
+   "pinnacle": 16
   },
   "configured_missing": []
  }
