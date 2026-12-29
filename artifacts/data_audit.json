@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T15:53:36+00:00",
+ "built": "2026-12-29T00:32:25+00:00",
  "scores": {
   "ok": true,
   "games": 3267,
@@ -404,11 +404,23 @@
  "injuries": {
   "ok": true,
   "listings": 50,
-  "not_active": 17,
+  "not_active": 19,
   "matched_share": 1.0,
   "unmatched": [],
   "n_unmatched": 0,
   "status_disagreements": [
+   {
+    "team": "DET",
+    "player": "Devin Cochran",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "DET",
+    "player": "Isiah Pacheco",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
    {
     "team": "DET",
     "player": "Thomas Harper",
@@ -416,27 +428,26 @@
     "league": "OUT"
    }
   ],
-  "n_status_disagree": 1,
+  "n_status_disagree": 3,
   "qb_flags": [],
-  "checked": "2026-12-28T15:53:44+00:00"
+  "checked": "2026-12-29T00:32:34+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261228T155331Z.json",
+  "snapshot": "odds_20261229T003220Z.json",
   "games": 17,
   "books_seen": {
    "draftkings": 17,
    "fanduel": 17,
+   "betonlineag": 15,
+   "lowvig": 15,
    "betrivers": 17,
    "novig": 17,
    "prophetx": 17,
    "betmgm": 17,
    "hardrockbet": 17,
-   "pinnacle": 14
+   "pinnacle": 15
   },
-  "configured_missing": [
-   "lowvig",
-   "betonlineag"
-  ]
+  "configured_missing": []
  }
 }
