@@ -1,9 +1,9 @@
 {
- "built": "2026-12-29T00:32:25+00:00",
+ "built": "2026-12-29T07:43:07+00:00",
  "scores": {
   "ok": true,
-  "games": 3267,
-  "matched": 3267,
+  "games": 3268,
+  "matched": 3268,
   "mismatches": [],
   "n_mismatch": 0,
   "unmatched": [],
@@ -12,7 +12,7 @@
  },
  "lines": {
   "ok": true,
-  "games": 3267,
+  "games": 3268,
   "missing_spread": 0,
   "missing_total": 0,
   "out_of_range": [],
@@ -403,50 +403,44 @@
  },
  "injuries": {
   "ok": true,
-  "listings": 50,
-  "not_active": 19,
-  "matched_share": 1.0,
-  "unmatched": [],
-  "n_unmatched": 0,
-  "status_disagreements": [
+  "listings": 800,
+  "not_active": 218,
+  "matched_share": 0.998,
+  "unmatched": [
    {
-    "team": "DET",
-    "player": "Devin Cochran",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
+    "team": "BUF",
+    "full_name": "Zach Davidson",
+    "position": "TE",
+    "report_status": "ACTIVE"
    },
    {
-    "team": "DET",
-    "player": "Isiah Pacheco",
-    "espn": "OUT",
-    "league": "QUESTIONABLE"
-   },
-   {
-    "team": "DET",
-    "player": "Thomas Harper",
-    "espn": "IR",
-    "league": "OUT"
+    "team": "BUF",
+    "full_name": "Mike Danna",
+    "position": "DE",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_status_disagree": 3,
+  "n_unmatched": 2,
+  "status_disagreements": [],
+  "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-29T00:32:34+00:00"
+  "checked": "2026-12-29T07:43:23+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261229T003220Z.json",
-  "games": 17,
+  "snapshot": "odds_20261229T074302Z.json",
+  "games": 16,
   "books_seen": {
-   "draftkings": 17,
-   "fanduel": 17,
-   "betonlineag": 15,
-   "lowvig": 15,
-   "betrivers": 17,
-   "novig": 17,
-   "prophetx": 17,
-   "betmgm": 17,
-   "hardrockbet": 17,
-   "pinnacle": 15
+   "draftkings": 16,
+   "fanduel": 16,
+   "lowvig": 14,
+   "betonlineag": 14,
+   "novig": 16,
+   "betrivers": 16,
+   "prophetx": 16,
+   "betmgm": 16,
+   "hardrockbet": 16,
+   "pinnacle": 14
   },
   "configured_missing": []
  }
