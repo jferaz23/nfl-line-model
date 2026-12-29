@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T07:43:07+00:00",
+ "built": "2026-12-29T15:59:35+00:00",
  "scores": {
   "ok": true,
   "games": 3268,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 218,
+  "not_active": 211,
   "matched_share": 0.998,
   "unmatched": [
    {
@@ -424,17 +424,17 @@
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-29T07:43:23+00:00"
+  "checked": "2026-12-29T15:59:45+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261229T074302Z.json",
+  "snapshot": "odds_20261229T155927Z.json",
   "games": 16,
   "books_seen": {
    "draftkings": 16,
    "fanduel": 16,
-   "lowvig": 14,
-   "betonlineag": 14,
+   "lowvig": 16,
+   "betonlineag": 16,
    "novig": 16,
    "betrivers": 16,
    "prophetx": 16,
