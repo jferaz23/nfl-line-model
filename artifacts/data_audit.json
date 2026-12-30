@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T02:43:58+00:00",
+ "built": "2026-12-30T09:57:39+00:00",
  "scores": {
   "ok": true,
   "games": 3268,
@@ -404,37 +404,25 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 224,
-  "matched_share": 0.996,
+  "not_active": 223,
+  "matched_share": 0.999,
   "unmatched": [
    {
     "team": "BUF",
     "full_name": "Mike Danna",
     "position": "DE",
     "report_status": "ACTIVE"
-   },
-   {
-    "team": "MIA",
-    "full_name": "Jayden Price",
-    "position": "CB",
-    "report_status": "ACTIVE"
-   },
-   {
-    "team": "TEN",
-    "full_name": "Justin Joly",
-    "position": "TE",
-    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 3,
+  "n_unmatched": 1,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-30T02:44:11+00:00"
+  "checked": "2026-12-30T09:57:50+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261230T024350Z.json",
+  "snapshot": "odds_20261230T095732Z.json",
   "games": 16,
   "books_seen": {
    "draftkings": 16,
@@ -446,7 +434,7 @@
    "prophetx": 16,
    "betmgm": 16,
    "hardrockbet": 16,
-   "pinnacle": 16
+   "pinnacle": 15
   },
   "configured_missing": []
  }
