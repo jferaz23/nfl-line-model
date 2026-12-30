@@ -1,13 +1,13 @@
 {
- "remaining": 209,
+ "remaining": 206,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2026-12-29T17:08:44-05:00",
- "last_api_run": "2026-12-29T22:07:40+00:00",
- "last_model_run": "2026-12-29T22:07:40+00:00",
+ "remaining_at": "2026-12-29T21:43:50-05:00",
+ "last_api_run": "2026-12-30T02:42:46+00:00",
+ "last_model_run": "2026-12-30T02:42:46+00:00",
  "last_decision": {
-  "at": "2026-12-29T22:07:40+00:00",
+  "at": "2026-12-30T02:42:46+00:00",
   "mode": "api",
-  "reason": "paced: every 2.0 h to last the month (212 credits left)"
+  "reason": "paced: every 1.9 h to last the month (209 credits left)"
  },
  "done": [
   "pregame-20261005T0020",
