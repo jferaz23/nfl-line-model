@@ -1,5 +1,5 @@
 {
- "built": "2026-12-30T22:59:04+00:00",
+ "built": "2026-12-31T03:36:31+00:00",
  "scores": {
   "ok": true,
   "games": 3268,
@@ -404,31 +404,25 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 260,
-  "matched_share": 0.998,
+  "not_active": 283,
+  "matched_share": 0.999,
   "unmatched": [
    {
     "team": "BUF",
     "full_name": "Mike Danna",
     "position": "DE",
     "report_status": "ACTIVE"
-   },
-   {
-    "team": "SF",
-    "full_name": "Titus Leo",
-    "position": "DE",
-    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 2,
+  "n_unmatched": 1,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-30T22:59:16+00:00"
+  "checked": "2026-12-31T03:36:40+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261230T225859Z.json",
+  "snapshot": "odds_20261231T033622Z.json",
   "games": 16,
   "books_seen": {
    "draftkings": 16,
