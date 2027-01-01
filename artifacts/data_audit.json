@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T19:03:50+00:00",
+ "built": "2027-01-01T00:39:54+00:00",
  "scores": {
   "ok": true,
   "games": 3268,
@@ -404,8 +404,8 @@
  "injuries": {
   "ok": true,
   "listings": 800,
-  "not_active": 275,
-  "matched_share": 0.998,
+  "not_active": 271,
+  "matched_share": 0.996,
   "unmatched": [
    {
     "team": "BUF",
@@ -418,17 +418,23 @@
     "full_name": "Mike Jackson",
     "position": "CB",
     "report_status": "ACTIVE"
+   },
+   {
+    "team": "PHI",
+    "full_name": "Emmanuel Henderson Jr.",
+    "position": "WR",
+    "report_status": "ACTIVE"
    }
   ],
-  "n_unmatched": 2,
+  "n_unmatched": 3,
   "status_disagreements": [],
   "n_status_disagree": 0,
   "qb_flags": [],
-  "checked": "2026-12-31T19:04:01+00:00"
+  "checked": "2027-01-01T00:40:04+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20261231T190341Z.json",
+  "snapshot": "odds_20270101T003945Z.json",
   "games": 16,
   "books_seen": {
    "draftkings": 16,
