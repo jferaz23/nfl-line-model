@@ -1,16 +1,15 @@
 {
- "remaining": 491,
+ "remaining": 488,
  "first_seen": "2026-09-29T17:24:00-04:00",
- "remaining_at": "2027-01-01T11:07:08-05:00",
- "last_api_run": "2027-01-01T16:06:19+00:00",
- "last_model_run": "2027-01-01T16:06:19+00:00",
+ "remaining_at": "2027-01-01T17:17:12-05:00",
+ "last_api_run": "2027-01-01T22:16:03+00:00",
+ "last_model_run": "2027-01-01T22:16:03+00:00",
  "last_decision": {
-  "at": "2027-01-01T16:06:19+00:00",
+  "at": "2027-01-01T22:16:03+00:00",
   "mode": "api",
-  "reason": "paced: every 6.0 h to last the month (494 credits left)"
+  "reason": "mandatory: Friday injury report"
  },
  "done": [
-  "injury-2026-10-07",
   "injury-2026-10-08",
   "injury-2026-10-09",
   "pregame-20261011T1700",
@@ -69,7 +68,8 @@
   "pregame-20261228T0120",
   "pregame-20261229T0115",
   "injury-2026-12-30",
-  "pregame-20270101T0115"
+  "pregame-20270101T0115",
+  "injury-2027-01-01"
  ],
  "reset_at": "2026-12-31T19:39:45-05:00"
 }

@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T16:07:13+00:00",
+ "built": "2027-01-01T22:17:21+00:00",
  "scores": {
   "ok": true,
   "games": 3269,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 254,
+  "not_active": 224,
   "matched_share": 0.996,
   "unmatched": [
    {
@@ -420,9 +420,9 @@
     "report_status": "ACTIVE"
    },
    {
-    "team": "PHI",
-    "full_name": "Emmanuel Henderson Jr.",
-    "position": "WR",
+    "team": "NYG",
+    "full_name": "Carson Wentz",
+    "position": "QB",
     "report_status": "ACTIVE"
    }
   ],
@@ -435,19 +435,25 @@
     "league": "OUT"
    },
    {
+    "team": "KC",
+    "player": "Omarr Norman-Lott",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
     "team": "LAC",
     "player": "Deane Leonard",
     "espn": "IR",
     "league": "QUESTIONABLE"
    }
   ],
-  "n_status_disagree": 2,
+  "n_status_disagree": 3,
   "qb_flags": [],
-  "checked": "2027-01-01T16:07:24+00:00"
+  "checked": "2027-01-01T22:17:32+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20270101T160708Z.json",
+  "snapshot": "odds_20270101T221712Z.json",
   "games": 15,
   "books_seen": {
    "draftkings": 15,
