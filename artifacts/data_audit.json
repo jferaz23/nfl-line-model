@@ -1,5 +1,5 @@
 {
- "built": "2027-01-01T22:17:21+00:00",
+ "built": "2027-01-02T10:00:50+00:00",
  "scores": {
   "ok": true,
   "games": 3269,
@@ -404,7 +404,7 @@
  "injuries": {
   "ok": true,
   "listings": 750,
-  "not_active": 224,
+  "not_active": 214,
   "matched_share": 0.996,
   "unmatched": [
    {
@@ -429,6 +429,54 @@
   "n_unmatched": 3,
   "status_disagreements": [
    {
+    "team": "BUF",
+    "player": "Zane Durant",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CAR",
+    "player": "Jaycee Horn",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CHI",
+    "player": "Zavier Scott",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "CHI",
+    "player": "Coby Bryant",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "DEN",
+    "player": "Frank Crum",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "DEN",
+    "player": "Sai'vion Jones",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "DET",
+    "player": "Thomas Harper",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "DET",
+    "player": "Malcolm Rodriguez",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "JAX",
     "player": "Zach Durfee",
     "espn": "IR",
@@ -441,19 +489,91 @@
     "league": "OUT"
    },
    {
+    "team": "LV",
+    "player": "Taron Johnson",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "LV",
+    "player": "Tim Keenan III",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
     "team": "LAC",
     "player": "Deane Leonard",
     "espn": "IR",
     "league": "QUESTIONABLE"
+   },
+   {
+    "team": "LA",
+    "player": "Davante Adams",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "MIN",
+    "player": "Josh Oliver",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "MIN",
+    "player": "Bo Richter",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NE",
+    "player": "TreVeyon Henderson",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "NYG",
+    "player": "Greg Newsome II",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "NYG",
+    "player": "J.J. McCarthy",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "SF",
+    "player": "Isaac Guerendo",
+    "espn": "OUT",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "SF",
+    "player": "De'Zhaun Stribling",
+    "espn": "IR",
+    "league": "QUESTIONABLE"
+   },
+   {
+    "team": "SEA",
+    "player": "Julian Neal",
+    "espn": "IR",
+    "league": "OUT"
+   },
+   {
+    "team": "SEA",
+    "player": "George Holani",
+    "espn": "IR",
+    "league": "OUT"
    }
   ],
-  "n_status_disagree": 3,
+  "n_status_disagree": 23,
   "qb_flags": [],
-  "checked": "2027-01-01T22:17:32+00:00"
+  "checked": "2027-01-02T10:00:58+00:00"
  },
  "books": {
   "ok": true,
-  "snapshot": "odds_20270101T221712Z.json",
+  "snapshot": "odds_20270102T100041Z.json",
   "games": 15,
   "books_seen": {
    "draftkings": 15,
